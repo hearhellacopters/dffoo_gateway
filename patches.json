@@ -7,41 +7,41 @@
       "patch_version": "0.0.5",
       "game_version": "GL",
       "min_server_version": "0.0.2",
-      "desc": "Required patch to play the GL version of the game.",
+      "desc": "Required patch to play the GL version of the game.\n\n### 0.0.5 - 2026-11-25\n- Fixed translation errors and typos.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.4 - 2026-11-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2025-01-05\n- Bug fixes.\n- Fixed translation errors.\n\n#### 0.0.1 - 2024-07-15\n- Translated missing JP assets.\n- Character assets for Rufus, Angeal, Xezat and Amarant.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 1,382 |\n| iOS | 1,395 |",
       "requires": [],
       "conflicts": [],
-      "hash": "81775f44ea87955a0594280f943634392045854ffbd7c5aba8574156206a0a6e",
+      "hash": "8208c47ec99cce5e4720c83c63ad9959deca442e8192bebac5ecb6a7847c5895",
       "files": [
         {
           "name": "Default_GL_Patch.zip.001",
-          "mega": "R2BnCC4L#uUo50rLZUkwMNl6WHF2uiXw6bn79bF0bbZKQF_Rf1sU",
-          "google": "1RleYyRaxdTiQoMXxjBW_97rOmoqmz6UT",
-          "hash": "895ab1cc216c6af9b83f3a19d53856b77abd8cf011e4fc4a2affbc5c51630acc"
+          "mega": "1qpznJqC#48o4dDaXfY6e4bfE1hVxSLdME2N_rtvFd_J76beMtF0",
+          "google": "100r1w-cE61p3VjtLFAkIBsU4jBd4sgGk",
+          "hash": "3a990d2e5dc4159c53eb9cffc201bae3ab4ad31ae2988b1e230755b726cdbbcc"
         },
         {
           "name": "Default_GL_Patch.zip.002",
-          "mega": "snoxwKQJ#GTTzDjSbDlc1qguFWGpSLD7t_y5F-Bm_bqQfvsWKnTQ",
-          "google": "1JoJWRt12m5Ob2aZzyKggCqXVZnu_0GyL",
-          "hash": "23c91ceac4c80592771000b48c7b249caffa361fb80572925b5e972dd4fea3fa"
+          "mega": "UzYXQCJC#yMbFlpoEZHWOfYgvUm4eyZLr-Obi1OkX6G8eZBsbpMQ",
+          "google": "1qBm1VE1y3YwstfWTL2TsUEpFpH8Htcuk",
+          "hash": "a0e706f81bc5f932cae489de3ffe4d20ead2f6c6cbee9463f9fabe3b3b6856f8"
         }
       ]
     },
     {
       "name": "Default_JP_Patch",
       "file": "Default_JP_Patch.zip",
-      "patch_version": "0.0.3",
+      "patch_version": "0.0.4",
       "game_version": "JP",
       "min_server_version": "0.0.2",
-      "desc": "Required patch to play the JP version of the game.",
+      "desc": "Required patch to play the JP version of the game.\n\n### 0.0.4 - 2026-11-25\n- Perfectum 6th Stratum: bosses' countdowns and conditions match GL's values, and their AI follows the new countdowns.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2026-10-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.1 - 2024-07-15\n- Back-ported GL only content.\n- Added missing GL only assets.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 264 |\n| iOS | 264 |",
       "requires": [],
       "conflicts": [],
-      "hash": "baba0d4ec11043d314ffa6349d5ffd7801d76172ca08e46c10e7ee45e33e9119",
+      "hash": "cb86350d9ae7c79defdddae625f976d92c58bd8ed97ad1e2c68766123a2124af",
       "files": [
         {
           "name": "Default_JP_Patch.zip",
-          "mega": "kyZX0BIa#TvrR39Ucx4vP-HwF4cjHEC2URWrff_NNn3eQva47ZL4",
-          "google": "1UWzjKDFnSmngHzxoB5WaRYuypM3RLDDC",
-          "hash": "baba0d4ec11043d314ffa6349d5ffd7801d76172ca08e46c10e7ee45e33e9119"
+          "mega": "UzAASAwb#LguY0hritvniEz8EDSngf3T1rL_O0MSvOS4iRKr1XOc",
+          "google": "1vZmsjwAfLCtNC4wX7Mee0kiF4WjUVzpy",
+          "hash": "cb86350d9ae7c79defdddae625f976d92c58bd8ed97ad1e2c68766123a2124af"
         }
       ]
     }
