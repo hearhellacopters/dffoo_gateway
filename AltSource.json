@@ -21,9 +21,9 @@
             "version": "1.35.1",
             "absoluteVersion": "1.35.1",
             "versionDate": "2023-11-28T09:00:00-08:00",
-            "versionDescription": "Version 1.35.1\n- Data for upcoming events.\n- Various UI changes and bug fixes.",
+            "versionDescription": "Version 1.35.1 (offline mod)\n\nQuality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules",
             "downloadURL": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-            "size": 69916650,
+            "size": 71476224,
             "subtitle": "The legendary heroes of Final Fantasy join forces.",
             "localizedDescription": "----------------------------------------\n◆ Game Info ◆\n----------------------------------------\n● A Dream Collaboration!\nLegendary heroes and villains from across the FINAL FANTASY series come together in a compelling story of powerful deities and a world in peril. Fans of the series will see their favorite characters in a brand-new adventure, and newcomers will experience the compelling story, drama, and combat that the FINAL FANTASY series is known for!\n\n● Turn-Based Combat with a Twist!\nEngage in simple yet strategic turn-based combat! The unique Bravery system challenges you to balance offense with defense as you build up your Bravery and wait for the right moment to strike!\n\n● Assemble Your Party!\nBuild parties from a cast of dozens of FINAL FANTASY heroes and villains and prepare them for battle with a variety of equipment and abilities. Embark on a journey alongside beloved characters and encounter familiar faces, summons, and more along the way!\n\n----------------------------------------\n◆ Story ◆\n----------------------------------------\nDarkness converges upon us, and the world crumbles before our very eyes…\nWhat was once a sanctuary for the weary has now become a battlefield.\nLong ago, the deities Spiritus and Materia warped the fabric of time and space to create a new world—a world they populated with warriors from other realms.\nThese men and women were forced to fight day and night without reprieve, and the strain of endless battle soon grew to be too great.\nWith battered bodies and shattered spirits, they sent out a cry for help…",
             "iconURL": "https://raw.githubusercontent.com/hearhellacopters/dffoo_gateway/refs/heads/main/assets/GL/imgs/iconURL.png",
@@ -41,9 +41,9 @@
                 {
                     "version": "1.35.1",
                     "date": "2023-11-28T09:00:00-08:00",
-                    "size": 69916650,
+                    "size": 71476224,
                     "downloadURL": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                    "localizedDescription": "Version 1.35.1\n- Data for upcoming events.\n- Various UI changes and bug fixes.",
+                    "localizedDescription": "Version 1.35.1 (offline mod)\n\nQuality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules",
                     "minOSVersion": "11.0"
                 }
             ],
@@ -67,9 +67,9 @@
             "version": "1.82.0",
             "absoluteVersion": "1.82.0",
             "versionDate": "2023-11-22T09:00:00-08:00",
-            "versionDescription": "Version 1.82.0\n- Bug fixes and performance improvements.",
+            "versionDescription": "Version 1.82.0 (offline mod)\n\nQuality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
             "downloadURL": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-            "size": 66394009,
+            "size": 66734020,
             "subtitle": "The legendary heroes of Final Fantasy join forces.",
             "localizedDescription": "----------------------------------------\n◆ Game Info ◆\n----------------------------------------\n● A Dream Collaboration!\nLegendary heroes and villains from across the FINAL FANTASY series come together in a compelling story of powerful deities and a world in peril. Fans of the series will see their favorite characters in a brand-new adventure, and newcomers will experience the compelling story, drama, and combat that the FINAL FANTASY series is known for!\n\n● Turn-Based Combat with a Twist!\nEngage in simple yet strategic turn-based combat! The unique Bravery system challenges you to balance offense with defense as you build up your Bravery and wait for the right moment to strike!\n\n● Assemble Your Party!\nBuild parties from a cast of dozens of FINAL FANTASY heroes and villains and prepare them for battle with a variety of equipment and abilities. Embark on a journey alongside beloved characters and encounter familiar faces, summons, and more along the way!\n\n----------------------------------------\n◆ Story ◆\n----------------------------------------\nDarkness converges upon us, and the world crumbles before our very eyes…\nWhat was once a sanctuary for the weary has now become a battlefield.\nLong ago, the deities Spiritus and Materia warped the fabric of time and space to create a new world—a world they populated with warriors from other realms.\nThese men and women were forced to fight day and night without reprieve, and the strain of endless battle soon grew to be too great.\nWith battered bodies and shattered spirits, they sent out a cry for help…",
             "iconURL": "https://raw.githubusercontent.com/hearhellacopters/dffoo_gateway/refs/heads/main/assets/JP/imgs/iconURL.png",
@@ -86,8 +86,8 @@
                     "version": "1.82.0",
                     "date": "2023-11-22T09:00:00-08:00",
                     "downloadURL": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                    "localizedDescription": "Version 1.82.0\n- Bug fixes and performance improvements.",
-                    "size": 66394009,
+                    "localizedDescription": "Version 1.82.0 (offline mod)\n\nQuality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
+                    "size": 66734020,
                     "minOSVersion": "11.0"
                 }
             ],
