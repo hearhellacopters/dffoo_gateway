@@ -1,0 +1,54 @@
+{
+    "sig": "zzNmvAtJvUOzlvl97Vp/0TdOUiyNrToJSy5xl8iDgSA=",
+    "_doc": "The client builds download/<os> on a dffoo_server lists, one per game version and OS. Written by dffoo_server's _scripts/tools/add_client.js; sig is the HMAC of this file's url (common/fetch_urls clients).",
+    "clients": [
+        {
+            "game_version": "GL",
+            "os": "Android",
+            "client_version": "1.35.1",
+            "app_code": "b6iv2xBlToVn8SfP3a1kw5hXDMcJKZr4LHqIuWG09Cyd7mgAFYeQzNtpOERUjs",
+            "label": "GL 1.35.1 Android mod (stock app_code)",
+            "url": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
+            "size": 80196776,
+            "sha256": "7743a2f0866e2b87d2dde2719f019192e355ae8e68f4290e1196c5880c9bd4e3",
+            "signed": true,
+            "added": "2026-11-28"
+        },
+        {
+            "game_version": "JP",
+            "os": "Android",
+            "client_version": "1.82.0",
+            "app_code": "F9vLtxWQGAK8by3qiSNBgTzw1koYuXIZhRc70M4aHD2fPV5Cjn6rOplEdeUsmJ",
+            "label": "JP 1.82.0 Android mod (stock app_code)",
+            "url": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
+            "size": 75987655,
+            "sha256": "fee3ea08beab520684b320273211b26fc9871bd862160b1a64fb13035f4893a8",
+            "signed": true,
+            "added": "2026-11-28"
+        },
+        {
+            "game_version": "GL",
+            "os": "iOS",
+            "client_version": "1.35.1",
+            "app_code": "fs7oIaZlcghypjReSDivNLQmnGz69xkrJtYTP5uCqWdw2U41BX3MbV8OHFKE0A",
+            "label": "GL 1.35.1 iOS mod (stock app_code)",
+            "url": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
+            "size": 69916650,
+            "sha256": "3b58368e3c844557a45ddff7c4d3e11251e336fdac0dece73d841017d65b8b50",
+            "signed": true,
+            "added": "2026-11-28"
+        },
+        {
+            "game_version": "JP",
+            "os": "iOS",
+            "client_version": "1.82.0",
+            "app_code": "34MPWHFcXGsjf8NUgBuAO1iexR2pnSItJ07vlwDqErCbdk6Kha5oLTZzmYVQ9y",
+            "label": "JP 1.82.0 iOS mod (stock app_code)",
+            "url": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
+            "size": 66394009,
+            "sha256": "a16571029f175c4258faf5a3bb14ce4713fa7e09e808b44684e772c6c7c099de",
+            "signed": true,
+            "added": "2026-11-28"
+        }
+    ]
+}
