@@ -7,15 +7,15 @@
             "client_version": "1.35.1",
             "app_code": "dffoo-gl-android-chain-1",
             "label": "GL 1.35.1 Android lib chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
-                "mega": "https://mega.nz/file/EzoXDYoa#1KdZ-C1iPsrztm_TbtF9e4ZR9e3mt_0PNBLTZr3X-bs"
+                "mega": "https://mega.nz/file/oiIVSLLD#a_Y2noDB5BJ0NO5RIeOLi_FkbbykqhpHWoQwesLLezU"
             },
             "size": 83375533,
-            "sha256": "93882070078afc07f39e9c20317e42e628b78dec13ec07a29007a02e8ac1ebf6",
+            "sha256": "dec46e3cbf1657156113adc2999168b6bba3c773e34833bc7b69138bb1c112af",
             "signed": true,
-            "added": "2026-11-28"
+            "added": "2026-12-01"
         },
         {
             "game_version": "JP",
@@ -23,15 +23,15 @@
             "client_version": "1.82.0",
             "app_code": "dffoo-jp-android-chain-1",
             "label": "JP 1.82.0 Android lib chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
-                "mega": "https://mega.nz/file/k2ozybLY#lMb6HDECz2SK71bAVZuFhSPVhryjlNc-U5fZC37yqqo"
+                "mega": "https://mega.nz/file/kmxBAI6L#shE_HeGFeroHafPHqPUC6_9w5-fc1iDK1DvlA6gjR5c"
             },
             "size": 75991715,
-            "sha256": "274c550f36dfc1d64bdbca40b9b5d852d9a7c77ef15ceaa57255459c19641b22",
+            "sha256": "1c3213896f59367db753eafc5dd4544aeb65b51962c592368a7f758ca7802a0f",
             "signed": true,
-            "added": "2026-11-28"
+            "added": "2026-12-01"
         },
         {
             "game_version": "GL",
@@ -39,16 +39,16 @@
             "client_version": "1.35.1",
             "app_code": "dffoo-gl-ios-chain-1",
             "label": "GL 1.35.1 iOS chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                "mega": "https://mega.nz/file/Yu4CwJzL#xyn61moo0SScn4B6_zyroFmBzB7Tf17RHWZuANADGBY",
-                "google": "https://drive.google.com/uc?export=download&id=1J-c51WP7BLKTw2lT-mayCZGvM9NFhNFX"
+                "mega": "https://mega.nz/file/sqQkTDTI#mPdWiLoAauZ3b4NwCHAwS7REXh8sHLGO3HQ0OA-kZ28",
+                "google": "https://drive.google.com/uc?export=download&id=1eg5NuU4EGjE7S9nTvJ_PycY6XoLwfOWa"
             },
-            "size": 71476224,
-            "sha256": "ba15560a8073557c93772f8c8bd78933464fa9ab7cc829545b650bc5826eca6b",
+            "size": 71476240,
+            "sha256": "e704dc2d6f0f5e2ed3ce6f3f7f792615a9739a54e6be9b81a505df8d9de921d3",
             "signed": true,
-            "added": "2026-11-28"
+            "added": "2026-12-01"
         },
         {
             "game_version": "JP",
@@ -56,16 +56,16 @@
             "client_version": "1.82.0",
             "app_code": "dffoo-jp-ios-chain-1",
             "label": "JP 1.82.0 iOS chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                "mega": "https://mega.nz/file/I7ISRQZQ#0iIbTjPV4W5lP1jqWvcYEgpsOEUHc187-3tr5dcyYqs",
-                "google": "https://drive.google.com/uc?export=download&id=1z-1aYkhSt-e_hpv6m5hNa9Hph4zIIiT-"
+                "mega": "https://mega.nz/file/g3ow3BTb#iQ-d3uoFs7ph4Ox2iw0Wva0BKJyrScwW31hcgoWAJyg",
+                "google": "https://drive.google.com/uc?export=download&id=1dkuUB7Ym2-6vJPfpxBmxdkFoG6ycBSN6"
             },
-            "size": 66734020,
-            "sha256": "7b4c5f387f9cdb2eb1d6b0c022163bd299ffb16e7a10e4a0442a89248be82a7d",
+            "size": 66734015,
+            "sha256": "ff81130c76baa46d428b47cca5cb2aacf4801f39e073e6b24a606f0c8f86d756",
             "signed": true,
-            "added": "2026-11-28"
+            "added": "2026-12-01"
         }
     ]
 }
