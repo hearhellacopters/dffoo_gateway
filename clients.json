@@ -7,15 +7,15 @@
             "client_version": "1.35.1",
             "app_code": "dffoo-gl-android-chain-1",
             "label": "GL 1.35.1 Android lib chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
-                "mega": "https://mega.nz/file/oiIVSLLD#a_Y2noDB5BJ0NO5RIeOLi_FkbbykqhpHWoQwesLLezU"
+                "mega": "https://mega.nz/file/Y6JHRJrK#Afy97ibgWYYUiEOxJkj59Kv2YZWW1r4Jk8U_17McHAQ"
             },
             "size": 83375533,
-            "sha256": "dec46e3cbf1657156113adc2999168b6bba3c773e34833bc7b69138bb1c112af",
+            "sha256": "3059cd8565687bfc95b1e1ef7d94116f13fa97d283b9eb9ad787c40e7434f90f",
             "signed": true,
-            "added": "2026-12-01"
+            "added": "2026-12-05"
         },
         {
             "game_version": "JP",
@@ -39,16 +39,16 @@
             "client_version": "1.35.1",
             "app_code": "dffoo-gl-ios-chain-1",
             "label": "GL 1.35.1 iOS chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                "mega": "https://mega.nz/file/sqQkTDTI#mPdWiLoAauZ3b4NwCHAwS7REXh8sHLGO3HQ0OA-kZ28",
-                "google": "https://drive.google.com/uc?export=download&id=1eg5NuU4EGjE7S9nTvJ_PycY6XoLwfOWa"
+                "mega": "https://mega.nz/file/IigUFRQC#MAvUXT7-5T4tJBV8lrEVIAiKgO7iTPLbblTA9C9M54E",
+                "google": "https://drive.google.com/uc?export=download&id=1XdV7bqW3tH7bqIrCgEhMxjfCX1Gs86Yk"
             },
-            "size": 71476240,
-            "sha256": "e704dc2d6f0f5e2ed3ce6f3f7f792615a9739a54e6be9b81a505df8d9de921d3",
+            "size": 71476427,
+            "sha256": "83bb4d6eaaf2e1b0362d5317d9fd350ba6a1bad84814c719c3a163dfb9ed881b",
             "signed": true,
-            "added": "2026-12-01"
+            "added": "2026-12-05"
         },
         {
             "game_version": "JP",
