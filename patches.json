@@ -4,44 +4,44 @@
     {
       "name": "Default_GL_Patch",
       "file": "Default_GL_Patch.zip",
-      "patch_version": "0.0.5",
+      "patch_version": "0.0.6",
       "game_version": "GL",
       "min_server_version": "0.0.2",
-      "desc": "Required patch to play the GL version of the game.\n\n### 0.0.5 - 2026-11-25\n- Fixed translation errors and typos.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.4 - 2026-11-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2025-01-05\n- Bug fixes.\n- Fixed translation errors.\n\n#### 0.0.1 - 2024-07-15\n- Translated missing JP assets.\n- Character assets for Rufus, Angeal, Xezat and Amarant.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 1,382 |\n| iOS | 1,395 |",
+      "desc": "Required patch to play the GL version of the game.\n\n### 0.0.6 - 2026-12-11\n- Every ticket and boost item has a description and icon (53 descriptions, 67 icons filled in), including the Bonus Token and the Ally Costume Token.\n- Four more loading screens, as in JP (needs the updated client).\n- The six-warrior co-op room's READY and Requesting... labels are in English.\n- Quest select text for 10 events that had none.\n- The summon boards' models (Ifrit to Bahamut) appear once the summon reaches level 20.\n- After a Crystal Quest clear, the notice says a new quest was selected instead of reporting a problem.\n- Accepts the new GL Android client (six-warrior co-op, Single Challenge points fix).\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.5 - 2026-11-25\n- Fixed translation errors and typos.\n\n#### 0.0.4 - 2026-11-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2025-01-05\n- Bug fixes.\n- Fixed translation errors.\n\n#### 0.0.1 - 2024-07-15\n- Translated missing JP assets.\n- Character assets for Rufus, Angeal, Xezat and Amarant.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 1,450 |\n| iOS | 1,463 |",
       "requires": [],
       "conflicts": [],
-      "hash": "8208c47ec99cce5e4720c83c63ad9959deca442e8192bebac5ecb6a7847c5895",
+      "hash": "f391a3d9024fc4bac3ccfd5e68f2583af9abb2cb4166865291af02a21b58c09a",
       "files": [
         {
           "name": "Default_GL_Patch.zip.001",
-          "mega": "1qpznJqC#48o4dDaXfY6e4bfE1hVxSLdME2N_rtvFd_J76beMtF0",
-          "google": "100r1w-cE61p3VjtLFAkIBsU4jBd4sgGk",
-          "hash": "3a990d2e5dc4159c53eb9cffc201bae3ab4ad31ae2988b1e230755b726cdbbcc"
+          "mega": "R7xH0LZB#NHk7gK9Glf34DpTYmyh6GlIo71LpDDtj9Hduo0lRP_Q",
+          "google": "1uD2psLKhxxcCUPrYRDwr1O1Hd-gdjZvZ",
+          "hash": "6e7fb7078487591519367b5ff8d35a015e01d289cfa600fb85700e2d39912c13"
         },
         {
           "name": "Default_GL_Patch.zip.002",
-          "mega": "UzYXQCJC#yMbFlpoEZHWOfYgvUm4eyZLr-Obi1OkX6G8eZBsbpMQ",
-          "google": "1qBm1VE1y3YwstfWTL2TsUEpFpH8Htcuk",
-          "hash": "a0e706f81bc5f932cae489de3ffe4d20ead2f6c6cbee9463f9fabe3b3b6856f8"
+          "mega": "MuJVFK6Q#5r4nP2tPoAltFFxXp5AxZ-M3pki1PpnUPY-PYEAYMyM",
+          "google": "1uwSd4pf01QkM1PEUEaSpiL3By5XmFJW8",
+          "hash": "9ed01081250f4cac3bef970fec8b73d0c120cffc7bc94452df2163ddb090ae77"
         }
       ]
     },
     {
       "name": "Default_JP_Patch",
       "file": "Default_JP_Patch.zip",
-      "patch_version": "0.0.4",
+      "patch_version": "0.0.5",
       "game_version": "JP",
       "min_server_version": "0.0.2",
-      "desc": "Required patch to play the JP version of the game.\n\n### 0.0.4 - 2026-11-25\n- Perfectum 6th Stratum: bosses' countdowns and conditions match GL's values, and their AI follows the new countdowns.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2026-10-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.1 - 2024-07-15\n- Back-ported GL only content.\n- Added missing GL only assets.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 264 |\n| iOS | 264 |",
+      "desc": "Required patch to play the JP version of the game.\n\n### 0.0.5 - 2026-12-11\n- Bonus Sphere Token Exchange back-ported from GL, with its banner and the Bonus Sphere Token icon.\n- Added the LD Power, Gold Chocobo, Silver Chocobo and Multi-Draw Ticket icons from GL.\n- Every ticket and boost item has a name, description and icon (31 names and descriptions, 72 icons filled in).\n- Quest select text for 70 events that had none, translated from GL's.\n- Power & Magic's Chasm [Co-op] (fields 519, 534 and 535) shows its own banners from GL.\n- The summon boards' models (Ifrit to Bahamut) appear once the summon reaches level 20.\n- After a Crystal Quest clear, the notice says a new quest was selected instead of reporting a problem.\n- Accepts the new JP Android client (six-warrior co-op, Single Challenge points fix).\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.4 - 2026-11-25\n- Perfectum 6th Stratum: bosses' countdowns and conditions match GL's values, and their AI follows the new countdowns.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2026-10-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.1 - 2024-07-15\n- Back-ported GL only content.\n- Added missing GL only assets.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 347 |\n| iOS | 347 |",
       "requires": [],
       "conflicts": [],
-      "hash": "cb86350d9ae7c79defdddae625f976d92c58bd8ed97ad1e2c68766123a2124af",
+      "hash": "1388ca3970b0905c92b7aa6ea0f6a47b1c5640acaa11d30f3620657949b244e7",
       "files": [
         {
           "name": "Default_JP_Patch.zip",
-          "mega": "UzAASAwb#LguY0hritvniEz8EDSngf3T1rL_O0MSvOS4iRKr1XOc",
-          "google": "1vZmsjwAfLCtNC4wX7Mee0kiF4WjUVzpy",
-          "hash": "cb86350d9ae7c79defdddae625f976d92c58bd8ed97ad1e2c68766123a2124af"
+          "mega": "Nz5DRIAR#jOo1rlygGbzQrh_jVzlG0AUr-FrnQpqVvYPo_y8LZsA",
+          "google": "1G5fXR7LdebidBxzQRxa-NL1hv6F4h1Ov",
+          "hash": "1388ca3970b0905c92b7aa6ea0f6a47b1c5640acaa11d30f3620657949b244e7"
         }
       ]
     }
