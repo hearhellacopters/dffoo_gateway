@@ -5,33 +5,33 @@
             "game_version": "GL",
             "os": "Android",
             "client_version": "1.35.1",
-            "app_code": "dffoo-gl-android-chain-1",
-            "label": "GL 1.35.1 Android lib chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures",
+            "app_code": "dffoo-gl-android-chain-2",
+            "label": "GL 1.35.1 Android lib chain, level 2",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
-                "mega": "https://mega.nz/file/Y6JHRJrK#Afy97ibgWYYUiEOxJkj59Kv2YZWW1r4Jk8U_17McHAQ"
+                "mega": "https://mega.nz/file/MjZlGa7J#gaqbTljd19ETikVaL3pN2ot-7ODQwh7zP5_1qIt2Iys"
             },
-            "size": 83375533,
-            "sha256": "3059cd8565687bfc95b1e1ef7d94116f13fa97d283b9eb9ad787c40e7434f90f",
+            "size": 83379629,
+            "sha256": "2d5d5adb1af43af2b2ca8bbff48aca459107ff1690d17060361e199a764d691d",
             "signed": true,
-            "added": "2026-12-05"
+            "added": "2026-12-11"
         },
         {
             "game_version": "JP",
             "os": "Android",
             "client_version": "1.82.0",
-            "app_code": "dffoo-jp-android-chain-1",
-            "label": "JP 1.82.0 Android lib chain, level 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
+            "app_code": "dffoo-jp-android-chain-2",
+            "label": "JP 1.82.0 Android lib chain, level 2",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
-                "mega": "https://mega.nz/file/kmxBAI6L#shE_HeGFeroHafPHqPUC6_9w5-fc1iDK1DvlA6gjR5c"
+                "mega": "https://mega.nz/file/c6oH1YbQ#4ItSHAIleRXZWMibfu3iRFmvy2Ow6gusar2aG4nKtmE"
             },
-            "size": 75991715,
-            "sha256": "1c3213896f59367db753eafc5dd4544aeb65b51962c592368a7f758ca7802a0f",
+            "size": 75995811,
+            "sha256": "95912eecbc969b1e54d7261a0d45dc142c54da70a1fb34a52b095a589fccd22f",
             "signed": true,
-            "added": "2026-12-01"
+            "added": "2026-12-11"
         },
         {
             "game_version": "GL",
