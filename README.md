@@ -10,7 +10,7 @@ Table of contense:
 - [Mac Machines](#for-mac-machines)
 - [Linux Machines](#for-linux-machines)
 
-The project status page can be found [here](https://hearhellacopters.github.io/dffoo_gateway/notice/status.html).
+The project status page can be found [here](https://hearhellacopters.github.io/dffoo_gateway/notice/status.html) and credits [here](https://hearhellacopters.github.io/dffoo_gateway/notice/credits.html).
 
 # For Android Devices
 
