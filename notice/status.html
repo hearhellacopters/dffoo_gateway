@@ -24,38 +24,9 @@
   <tr><td>GL iOS client</td><td>1.35.1, update 2</td></tr>
   <tr><td>JP iOS client</td><td>1.82.0, update 2</td></tr>
  </table>
- <!-- server release notes: begin (written by dffoo_server/_scripts/tools/publish_server.js from RELEASE_NOTES.md: edit that file, not this block) -->
- <div class=line><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAxoAAAADCAYAAAAUcXmcAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA8dpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYxIDY0LjE0MDk0OSwgMjAxMC8xMi8wNy0xMDo1NzowMSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wUmlnaHRzPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvcmlnaHRzLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcFJpZ2h0czpNYXJrZWQ9IkZhbHNlIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MzZCQTlENEJFNDdERTUxMTk2RDlGNUU5REFDNDNBQjIiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RkM0RjNFOEY3MDFDMTFFNjk4OTBDOTI2RjdFRjY5NTgiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RkM0RjNFOEU3MDFDMTFFNjk4OTBDOTI2RjdFRjY5NTgiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNS4xIFdpbmRvd3MiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpGQTA2NkRDQ0ZENkZFNjExODI4QTlGNTkxQjA1NDdGMyIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmFmZWIwZWE1LWE5YWEtMTE3OS05NmI1LWIwMGU4OWQ5NTQ2NSIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PjyzHfwAAACDSURBVHja7NS9CoJwGEbxvyENQQ6G0Afev6661MXUUPQBYUvQ0GAewUtwSDg/OLz7M7xRUVZJCGFFa9rSjvLhbiijlBbUBkmalv5vLWlOP+fQH4joS2+aOYekien/1ode9KQ7Xeky3Bs9qImPp7NzSZIkSRpVfNjXriBJkiRpVJ0AAwA6PBXcH8gvXAAAAABJRU5ErkJggg==" width=794 height=3 alt=""></div>
- <h2>Server Release Notes</h2>
- <style>.notes{margin:0 10px 12px}.notes summary{cursor:pointer;font-size:26px;color:#f0efcf;padding:6px 0;outline:none}.notes summary .date{margin-left:14px}.notes h3{font-size:24px;color:#ffff00;margin:12px 0 8px 10px}.notes p{font-size:24px;line-height:1.45;margin:0 10px 10px}.notes code{color:#c8d2ee}</style>
- <details class=notes><summary>0.0.4 <span class=date>December 13, 2026</span></summary>
-  <h3>Server</h3>
-  <ul class=points>
-   <li>The server updates itself: the admin panel's new Server page shows this server's version, the newest release with its notes and the downloads for each system. "Download" fetches the build for this machine and checks its release signature and every file; "Restart to update" swaps the changed files and starts the new server. Settings, saves, assets, patches and logs are never touched, and the old files are put back if the new server does not start.</li>
-   <li>Saves an older build wrote are upgraded once, on the first start of a new version, after the <code>db</code> folder is copied aside.</li>
-   <li>The server runs with no internet connection. Only installing assets or patches, the download links and the check for a newer server need one, and without it they warn instead of failing.</li>
-   <li>A file the server does not have answers a real 404, and failed connections and cut-off answers are logged.</li>
-   <li>A problem report can carry the server's log, cleaned of addresses, paths and secrets.</li>
-   <li>Event Select notice page stays logged in now for 30 days.</li>
-  </ul>
-  <h3>Game</h3>
-  <ul class=points>
-   <li>World of Illusions Ultimate: "Gates of (summon) 2" drops the summon's Anima (5, with a 50% and a 25% chance of 5 more each). Nothing dropped it before the level 20 gate, so every summon stopped at level 13.</li>
-   <li>Enhancement boards: a weapon gate stays open once its weapon was maxed, whether the weapon is still held or was sold (#5).</li>
-   <li>Enhancement boards: the four level gates follow the character's crystal level, as on the live game. They compared the character's own level, so a crystal at 75 could leave them shut (#14).</li>
-   <li>Mog's Gym: Advanced Weakness opens on a pact with Ifrit, and the conditions after it moved down one.</li>
-   <li>Fixed large score requirements on missions in "Of Smoke and Mirrors".</li>
-  </ul>
- </details>
- <details class=notes><summary>0.0.3 <span class=date>December 12, 2026</span></summary>
-  <ul class=points>
-   <li>The first alpha / beta build. Each tester's install is opened with an invite key, and the problem report page in the game's notices sends a report with the server's details and the last requests.</li>
-   <li>Builds for Linux and Mac beside Windows.</li>
-   <li>Player saves are sealed: a save opens only on the install that wrote it, and a damaged one is put back from the backup copy instead of being read as empty.</li>
-   <li>A first start writes its own <code>.env</code> settings file, and the server works from its own folder wherever it is started from.</li>
-   <li>A new build copied over an old folder rebuilds its game tables on the next start.</li>
-  </ul>
- </details>
+<!-- server release notes: begin (written by dffoo_server/_scripts/tools/gateway_site.js: not by hand) -->
+ <style>.notes-link{text-align:center;font-size:24px;margin:16px 0 0}.notes-link a{color:#ffff00}</style>
+ <p class=notes-link><a href="https://hearhellacopters.github.io/dffoo_gateway/RELEASE_NOTES.html">Server release notes</a></p>
 <!-- server release notes: end -->
  <div class=line><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAxoAAAADCAYAAAAUcXmcAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA8dpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYxIDY0LjE0MDk0OSwgMjAxMC8xMi8wNy0xMDo1NzowMSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wUmlnaHRzPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvcmlnaHRzLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcFJpZ2h0czpNYXJrZWQ9IkZhbHNlIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6MzZCQTlENEJFNDdERTUxMTk2RDlGNUU5REFDNDNBQjIiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RkM0RjNFOEY3MDFDMTFFNjk4OTBDOTI2RjdFRjY5NTgiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RkM0RjNFOEU3MDFDMTFFNjk4OTBDOTI2RjdFRjY5NTgiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNS4xIFdpbmRvd3MiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpGQTA2NkRDQ0ZENkZFNjExODI4QTlGNTkxQjA1NDdGMyIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmFmZWIwZWE1LWE5YWEtMTE3OS05NmI1LWIwMGU4OWQ5NTQ2NSIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PjyzHfwAAACDSURBVHja7NS9CoJwGEbxvyENQQ6G0Afev6661MXUUPQBYUvQ0GAewUtwSDg/OLz7M7xRUVZJCGFFa9rSjvLhbiijlBbUBkmalv5vLWlOP+fQH4joS2+aOYekien/1ode9KQ7Xeky3Bs9qImPp7NzSZIkSRpVfNjXriBJkiRpVJ0AAwA6PBXcH8gvXAAAAABJRU5ErkJggg==" width=794 height=3 alt=""></div>
  <h2>What You Can Play</h2>
