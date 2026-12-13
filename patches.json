@@ -4,25 +4,25 @@
     {
       "name": "Default_GL_Patch",
       "file": "Default_GL_Patch.zip",
-      "patch_version": "0.0.6",
+      "patch_version": "0.0.7",
       "game_version": "GL",
       "min_server_version": "0.0.2",
-      "desc": "Required patch to play the GL version of the game.\n\n### 0.0.6 - 2026-12-11\n- Every ticket and boost item has a description and icon (53 descriptions, 67 icons filled in), including the Bonus Token and the Ally Costume Token.\n- Four more loading screens, as in JP.\n- The six-warrior co-op room's READY and Requesting... labels are in English.\n- Quest select text for 10 events that had none.\n- The summon boards' models (Ifrit to Bahamut) appear once the summon reaches level 20.\n- After a Crystal Quest clear, the notice says a new quest was selected instead of reporting a problem.\n- Accepts the new GL Android client (six-warrior co-op, Single Challenge points fix).\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.5 - 2026-11-25\n- Fixed translation errors and typos.\n\n#### 0.0.4 - 2026-11-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2025-01-05\n- Bug fixes.\n- Fixed translation errors.\n\n#### 0.0.1 - 2024-07-15\n- Translated missing JP assets.\n- Character assets for Rufus, Angeal, Xezat and Amarant.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 1,450 |\n| iOS | 1,463 |",
+      "desc": "Required patch to play the GL version of the game.\n\n### 0.0.7 - 2026-12-13\n- Accepts the new GL Android client (update 3) and GL iOS client (update 2), which fix a crash on the Party Used screen at the end of a quest.\n- The server's log and problem reports name each client by its update number.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.6 - 2026-12-11\n- Every ticket and boost item has a description and icon (53 descriptions, 67 icons filled in), including the Bonus Token and the Ally Costume Token.\n- Four more loading screens, as in JP.\n- The six-warrior co-op room's READY and Requesting... labels are in English.\n- Quest select text for 10 events that had none.\n- The summon boards' models (Ifrit to Bahamut) appear once the summon reaches level 20.\n- After a Crystal Quest clear, the notice says a new quest was selected instead of reporting a problem.\n- Accepts the new GL Android client (six-warrior co-op, Single Challenge points fix).\n\n#### 0.0.5 - 2026-11-25\n- Fixed translation errors and typos.\n\n#### 0.0.4 - 2026-11-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2025-01-05\n- Bug fixes.\n- Fixed translation errors.\n\n#### 0.0.1 - 2024-07-15\n- Translated missing JP assets.\n- Character assets for Rufus, Angeal, Xezat and Amarant.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 1,450 |\n| iOS | 1,463 |",
       "requires": [],
       "conflicts": [],
-      "hash": "f391a3d9024fc4bac3ccfd5e68f2583af9abb2cb4166865291af02a21b58c09a",
+      "hash": "efe5771c5365dcc8e7869931329ae24ed80099eb9986d673ae666c2c11b099f5",
       "files": [
         {
           "name": "Default_GL_Patch.zip.001",
-          "mega": "R7xH0LZB#NHk7gK9Glf34DpTYmyh6GlIo71LpDDtj9Hduo0lRP_Q",
-          "google": "1uD2psLKhxxcCUPrYRDwr1O1Hd-gdjZvZ",
+          "mega": "xm5ghKha#NHk7gK9Glf34DpTYmyh6GlIo71LpDDtj9Hduo0lRP_Q",
+          "google": "15sXNUj2gqQJxBnC-mx-doaU8piss8etw",
           "hash": "6e7fb7078487591519367b5ff8d35a015e01d289cfa600fb85700e2d39912c13"
         },
         {
           "name": "Default_GL_Patch.zip.002",
-          "mega": "MuJVFK6Q#5r4nP2tPoAltFFxXp5AxZ-M3pki1PpnUPY-PYEAYMyM",
-          "google": "1uwSd4pf01QkM1PEUEaSpiL3By5XmFJW8",
-          "hash": "9ed01081250f4cac3bef970fec8b73d0c120cffc7bc94452df2163ddb090ae77"
+          "mega": "hjJ3hILI#r1K3vc9Mc9vvnOP22h7LIXz8uWVkQHbW3M3L-MWgUw0",
+          "google": "1IZ63ci8-uZAyHmMAGB6z7iw6_aoOAUMi",
+          "hash": "f5d19322e50002cc289f0cfb5b5b94112f7202dd077ec3907948152e148d0757"
         }
       ]
     },
