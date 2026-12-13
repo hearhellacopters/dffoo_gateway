@@ -2,7 +2,7 @@
 
 What changed in each build of the server, newest first. The version a server runs is on its start up banner and on
 the admin panel's Server page. Report issues to:
-https://github.com/hearhellacopters/dffoo_issues/issues.
+[https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
 ## 0.0.4 - 2026-12-13
 ### Server
