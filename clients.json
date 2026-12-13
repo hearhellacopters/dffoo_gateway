@@ -21,17 +21,17 @@
             "game_version": "JP",
             "os": "Android",
             "client_version": "1.82.0",
-            "app_code": "dffoo-jp-android-chain-2",
-            "label": "JP 1.82.0 Android client, update 2",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones",
+            "app_code": "dffoo-jp-android-chain-3",
+            "label": "JP 1.82.0 Android client, update 3",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
-                "mega": "https://mega.nz/file/c6oH1YbQ#4ItSHAIleRXZWMibfu3iRFmvy2Ow6gusar2aG4nKtmE"
+                "mega": "https://mega.nz/file/gnoUmLQQ#qXL-BmngZEEI8JlMKGteucipGqJjcrZ7gpbb5hypEUY"
             },
             "size": 75995811,
-            "sha256": "95912eecbc969b1e54d7261a0d45dc142c54da70a1fb34a52b095a589fccd22f",
+            "sha256": "4087c5040678a9c9c660a1b44be66729ea87eb429826f8328ff3bec9d777c85b",
             "signed": true,
-            "added": "2026-12-11"
+            "added": "2026-12-13"
         },
         {
             "game_version": "GL",
@@ -54,18 +54,18 @@
             "game_version": "JP",
             "os": "iOS",
             "client_version": "1.82.0",
-            "app_code": "dffoo-jp-ios-chain-1",
-            "label": "JP 1.82.0 iOS client, update 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events",
+            "app_code": "dffoo-jp-ios-chain-2",
+            "label": "JP 1.82.0 iOS client, update 2",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (No Member) to the top of the support list\n\nAdditions:\n- Damage number removal in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Back-ported most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                "mega": "https://mega.nz/file/g3ow3BTb#iQ-d3uoFs7ph4Ox2iw0Wva0BKJyrScwW31hcgoWAJyg",
-                "google": "https://drive.google.com/uc?export=download&id=1dkuUB7Ym2-6vJPfpxBmxdkFoG6ycBSN6"
+                "mega": "https://mega.nz/file/06BxQBDS#ned0TU3KZLCuyUIPas8LJ7_d6ovOSbnBP3QT3-a0Fa0",
+                "google": "https://drive.google.com/uc?export=download&id=1uXZW9RM4wgK_Ybrd-5vd6ZMHvNdI4ALf"
             },
-            "size": 66734015,
-            "sha256": "ff81130c76baa46d428b47cca5cb2aacf4801f39e073e6b24a606f0c8f86d756",
+            "size": 66735334,
+            "sha256": "3e8db1b1e82814713ebb01766d2037b484bebcc4ff40e0c45f1461774d3751fc",
             "signed": true,
-            "added": "2026-12-01"
+            "added": "2026-12-13"
         }
     ]
 }
