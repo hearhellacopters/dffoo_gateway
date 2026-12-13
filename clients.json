@@ -5,17 +5,17 @@
             "game_version": "GL",
             "os": "Android",
             "client_version": "1.35.1",
-            "app_code": "dffoo-gl-android-chain-2",
-            "label": "GL 1.35.1 Android client, update 2",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones",
+            "app_code": "dffoo-gl-android-chain-3",
+            "label": "GL 1.35.1 Android client, update 3",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking (Adjust, Firebase Analytics)\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a crash on the Party Used screen at the end of a quest",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
-                "mega": "https://mega.nz/file/MjZlGa7J#gaqbTljd19ETikVaL3pN2ot-7ODQwh7zP5_1qIt2Iys"
+                "mega": "https://mega.nz/file/YyQgwaRR#OHI0-5qx75oWGgCAXg9KHN4N68GSU_cIzo7oTZPv4Nc"
             },
             "size": 83379629,
-            "sha256": "2d5d5adb1af43af2b2ca8bbff48aca459107ff1690d17060361e199a764d691d",
+            "sha256": "35138d1aabae302ad31a3d1a6f1a6598cc106978bb1b96904ab185b305327bd3",
             "signed": true,
-            "added": "2026-12-11"
+            "added": "2026-12-13"
         },
         {
             "game_version": "JP",
@@ -37,18 +37,18 @@
             "game_version": "GL",
             "os": "iOS",
             "client_version": "1.35.1",
-            "app_code": "dffoo-gl-ios-chain-1",
-            "label": "GL 1.35.1 iOS client, update 1",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures",
+            "app_code": "dffoo-gl-ios-chain-2",
+            "label": "GL 1.35.1 iOS client, update 2",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Mission reward array support (less data)\n- Moved no support (None) to the top of the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Fixed a crash on the Party Used screen at the end of a quest",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                "mega": "https://mega.nz/file/IigUFRQC#MAvUXT7-5T4tJBV8lrEVIAiKgO7iTPLbblTA9C9M54E",
-                "google": "https://drive.google.com/uc?export=download&id=1XdV7bqW3tH7bqIrCgEhMxjfCX1Gs86Yk"
+                "mega": "https://mega.nz/file/pnYXHa4C#EhiSwIrosGktM7JVnLMqo_l7IWnLKf_nMksX9WiCIV0",
+                "google": "https://drive.google.com/uc?export=download&id=1v1m0zYA806XPShjSrkDc2lHA1fxFd18U"
             },
-            "size": 71476427,
-            "sha256": "83bb4d6eaaf2e1b0362d5317d9fd350ba6a1bad84814c719c3a163dfb9ed881b",
+            "size": 71476430,
+            "sha256": "fa5475fe52485400218ec0a81018a04f5989feba24279c59ceaa1adea0982b62",
             "signed": true,
-            "added": "2026-12-05"
+            "added": "2026-12-13"
         },
         {
             "game_version": "JP",
