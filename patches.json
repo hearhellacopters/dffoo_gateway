@@ -29,19 +29,19 @@
     {
       "name": "Default_JP_Patch",
       "file": "Default_JP_Patch.zip",
-      "patch_version": "0.0.6",
+      "patch_version": "0.0.7",
       "game_version": "JP",
       "min_server_version": "0.0.2",
-      "desc": "Required patch to play the JP version of the game.\n\n### 0.0.6 - 2026-12-13\n- Accepts the new JP Android client (update 3) and JP iOS client (update 2), which fix a rare crash when a summon icon loads (party, summon and co-op lobby screens). The iOS client also gets six-warrior co-op.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.5 - 2026-12-11\n- Bonus Sphere Token Exchange back-ported from GL, with its banner and the Bonus Sphere Token icon.\n- Added the LD Power, Gold Chocobo, Silver Chocobo and Multi-Draw Ticket icons from GL.\n- Every ticket and boost item has a name, description and icon (31 names and descriptions, 72 icons filled in).\n- Quest select text for 70 events that had none, translated from GL's.\n- Power & Magic's Chasm [Co-op] (fields 519, 534 and 535) shows its own banners from GL.\n- The summon boards' models (Ifrit to Bahamut) appear once the summon reaches level 20.\n- After a Crystal Quest clear, the notice says a new quest was selected instead of reporting a problem.\n- Accepts the new JP Android client (six-warrior co-op, Single Challenge points fix).\n\n#### 0.0.4 - 2026-11-25\n- Perfectum 6th Stratum: bosses' countdowns and conditions match GL's values, and their AI follows the new countdowns.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2026-10-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.1 - 2024-07-15\n- Back-ported GL only content.\n- Added missing GL only assets.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 347 |\n| iOS | 347 |",
+      "desc": "Required patch to play the JP version of the game.\n\n### 0.0.7 - 2026-12-14\n- Abyss battles show GL's glitch effects: A New Episode and its Reactors, Mist Memoria, A Lead to the Thick of It, Dateless Rendezvous, Normalis and Perfectum. Transcendence Tier 14, Crucible 2 and Thalassic Ravages [Co-op] share those stages and show them too, as on GL.\n\n<details>\n<summary>Change history</summary>\n\n#### 0.0.6 - 2026-12-13\n- Accepts the new JP Android client (update 3) and JP iOS client (update 2), which fix a rare crash when a summon icon loads (party, summon and co-op lobby screens). The iOS client also gets six-warrior co-op.\n\n#### 0.0.5 - 2026-12-11\n- Bonus Sphere Token Exchange back-ported from GL, with its banner and the Bonus Sphere Token icon.\n- Added the LD Power, Gold Chocobo, Silver Chocobo and Multi-Draw Ticket icons from GL.\n- Every ticket and boost item has a name, description and icon (31 names and descriptions, 72 icons filled in).\n- Quest select text for 70 events that had none, translated from GL's.\n- Power & Magic's Chasm [Co-op] (fields 519, 534 and 535) shows its own banners from GL.\n- The summon boards' models (Ifrit to Bahamut) appear once the summon reaches level 20.\n- After a Crystal Quest clear, the notice says a new quest was selected instead of reporting a problem.\n- Accepts the new JP Android client (six-warrior co-op, Single Challenge points fix).\n\n#### 0.0.4 - 2026-11-25\n- Perfectum 6th Stratum: bosses' countdowns and conditions match GL's values, and their AI follows the new countdowns.\n\n#### 0.0.3 - 2026-11-22\n- Added missing html guide pages.\n\n#### 0.0.2 - 2026-10-25\n- Patches assets for modded offline client changes.\n\n#### 0.0.1 - 2024-07-15\n- Back-ported GL only content.\n- Added missing GL only assets.\n\n</details>\n\n| Platform | Files |\n|---|---|\n| Android | 351 |\n| iOS | 351 |",
       "requires": [],
       "conflicts": [],
-      "hash": "ba2406660aa892a8f78edd8d70e434c4f06d7861cbb74a6e0215b2e05b2aa580",
+      "hash": "4e2331b66a1578d89fb94e152ec18d9a40f813667ff85ea510e8880ac5658a57",
       "files": [
         {
           "name": "Default_JP_Patch.zip",
-          "mega": "Qug1WRKQ#1R5qE6WF-lmdMisYoA9DB8mtrFubDVKQwIKNTAf69tw",
-          "google": "1EP18UKrapX8H3K-BFTBe9R43eg9Mouq1",
-          "hash": "ba2406660aa892a8f78edd8d70e434c4f06d7861cbb74a6e0215b2e05b2aa580"
+          "mega": "AjxnXLab#BV4-LkOaVEffbx-iybLcZKm2MrjD4Ha7BtLguYVrFnI",
+          "google": "1SHBwpgzTJfBV14g4Oe_3rIU5cEQfD029",
+          "hash": "4e2331b66a1578d89fb94e152ec18d9a40f813667ff85ea510e8880ac5658a57"
         }
       ]
     }
