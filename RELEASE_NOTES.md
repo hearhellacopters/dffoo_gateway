@@ -4,7 +4,21 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.0.4 - 2026-12-13
+## 0.0.5 - 2026-12-14
+- A build that is handed out, with no download, updates from the admin panel too: put the zip you were given in the server's `update` folder and the Server page offers "Install". The zip is checked against the release list before anything is unpacked. Updating from 0.0.4, put it in a folder named after the new version inside `update` (for example `update/0.0.5`) and choose "Download".
+- The server's folder has an `update` folder from the start, with a note in it: it is where the zip of a new build goes.
+- An update's zip is kept after the install, in the `update` folder, so it can be used for another copy of the server. Tick "Delete the zip file after install" on the Server page to have it removed, as on the Patches page.
+- Admin panel: the Server, Clients and Patches pages share the same Refresh button (Patches had none), and their General Info is shorter.
+- Artifacts: enhancing several artifacts at once for a character with free passive slots acquires as many new passives as fit (up to 7) and only asks which to replace for the rest. Before, nothing was acquired when they did not all fit, the replace screen had nothing to overwrite and could only be quit, losing them (#15 of dffoo_issues). Passives a 0.0.4 server left unacquired with slots free are acquired on the first start.
+- Costumes: a bought costume is held as a costume, for its own character only. Before, every character was drawn wearing it, and a character with no such costume sent the game back to the title with "Game data has been updated" (#17 of dffoo_issues). Costumes a 0.0.4 server saved are moved on the first start.
+- When the connection drops while an action is being saved (enhancing a weapon, a purchase), the game's retry now gets the original result instead of an error saying a material is not on the account. The action was saved the first time and is never done twice.
+- Gem Exchange shops: buying 5 or more of a piece of gear at once (the screen lets you pick up to 99) no longer fails with an error (#22 of dffoo_issues).
+- Bosses of the events and Abyss floors only GL ran have their own HP and stats back; they had a common enemy's (the Flan of Flan Mania! had 4,550 HP where it should have 550,000). Their score missions can be met again, 366 enemy levels over 111 events and floors (#20 and #21 of dffoo_issues). The game downloads the corrected enemy table on its next start.
+- Chocobo Token Exchange: Pandemonium's Wild Points can be bought, as every other summon's (1,000 for 3 or for 1 token); they were missing from the shop.
+
+<details markdown="1">
+<summary>0.0.4 - 2026-12-13</summary>
+
 ### Server
 - The server updates itself: the admin panel's new Server page shows this server's version, the newest release with
   its notes and the downloads for each system. "Download" fetches the build for this machine and checks its release
@@ -27,6 +41,8 @@ the admin panel's Server page. Report issues to:
   the character's own level, so a crystal at 75 could leave them shut (#14).
 - Mog's Gym: Advanced Weakness opens on a pact with Ifrit, and the conditions after it moved down one.
 - Fixed large score requirements on missions in "Of Smoke and Mirrors".
+
+</details>
 
 <details markdown="1">
 <summary>0.0.3 - 2026-12-12</summary>

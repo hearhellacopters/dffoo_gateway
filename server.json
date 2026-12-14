@@ -1,39 +1,46 @@
 {
     "sig": "qgyH+nKUljWokgpezwfo9/oYmj7Jpnyj37n+jqF3x9E=",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "urls": [],
     "releases": [
+        {
+            "version": "0.0.5",
+            "channel": "beta",
+            "released": "2026-12-14",
+            "desc": "- A build that is handed out, with no download, updates from the admin panel too: put the zip you were given in the server's `update` folder and the Server page offers \"Install\". The zip is checked against the release list before anything is unpacked. Updating from 0.0.4, put it in a folder named after the new version inside `update` (for example `update/0.0.5`) and choose \"Download\".\n- The server's folder has an `update` folder from the start, with a note in it: it is where the zip of a new build goes.\n- An update's zip is kept after the install, in the `update` folder, so it can be used for another copy of the server. Tick \"Delete the zip file after install\" on the Server page to have it removed, as on the Patches page.\n- Admin panel: the Server, Clients and Patches pages share the same Refresh button (Patches had none), and their General Info is shorter.\n- Artifacts: enhancing several artifacts at once for a character with free passive slots acquires as many new passives as fit (up to 7) and only asks which to replace for the rest. Before, nothing was acquired when they did not all fit, the replace screen had nothing to overwrite and could only be quit, losing them (#15 of dffoo_issues). Passives a 0.0.4 server left unacquired with slots free are acquired on the first start.\n- Costumes: a bought costume is held as a costume, for its own character only. Before, every character was drawn wearing it, and a character with no such costume sent the game back to the title with \"Game data has been updated\" (#17 of dffoo_issues). Costumes a 0.0.4 server saved are moved on the first start.\n- When the connection drops while an action is being saved (enhancing a weapon, a purchase), the game's retry now gets the original result instead of an error saying a material is not on the account. The action was saved the first time and is never done twice.\n- Gem Exchange shops: buying 5 or more of a piece of gear at once (the screen lets you pick up to 99) no longer fails with an error (#22 of dffoo_issues).\n- Bosses of the events and Abyss floors only GL ran have their own HP and stats back; they had a common enemy's (the Flan of Flan Mania! had 4,550 HP where it should have 550,000). Their score missions can be met again, 366 enemy levels over 111 events and floors (#20 and #21 of dffoo_issues). The game downloads the corrected enemy table on its next start.\n- Chocobo Token Exchange: Pandemonium's Wild Points can be bought, as every other summon's (1,000 for 3 or for 1 token); they were missing from the shop.",
+            "builds": {
+                "win-x64": {
+                    "file": "dffoo_server-0.0.5-win-x64.zip",
+                    "size": 113957195,
+                    "sha256": "b46b93102b2dde08cc6bc6302516b21f1744c3e1900f4c19f3c1c793786ccb0a",
+                    "signature": "4nTGSdyAK9Pu3lagp0WnHpVtQWOfsxjzs2vce26gytXDDn3Hz/74ajrCg0woFJcG6HZ4l1k2WNunfOAlaqeiAw=="
+                },
+                "linux-x64": {
+                    "file": "dffoo_server-0.0.5-linux-x64.zip",
+                    "size": 106188657,
+                    "sha256": "4032aedd615dd24bbffc803001827322afb74dd5bdf5779283f30b688a23dbf1",
+                    "signature": "pJUPHdc+ed31ooUCjZ3cutmQpa1bO489XDwuZtihgH+xgciYiiGbJRJjc/dYopNdjvA/Hx5IZCvc+ODIGUKHAg=="
+                },
+                "mac-x64": {
+                    "file": "dffoo_server-0.0.5-mac-x64.zip",
+                    "size": 103241240,
+                    "sha256": "acd21c11403aa5f8c3a2afc1fb49c96297045821960292af2a29b58521bcc4d1",
+                    "signature": "7sAQuBez53fPPmcyDIv2G5bHIHfS/f2k11jLC0spiv0gRczXqioPg1x+TSLLv5Xs5ZC4YAvrIl6reeCIQLY3Bw=="
+                },
+                "mac-arm64": {
+                    "file": "dffoo_server-0.0.5-mac-arm64.zip",
+                    "size": 97494231,
+                    "sha256": "8ddbd2c87ec2d3c5f211c8aa6c25b6ac9b6d1810e244bcaee61d87c306649121",
+                    "signature": "qUhx1At+PmG23BPcDqe6JJqcZ7bGiYdfGfWPirbUNzVBWDtwoO7Cmw9dJ8SI7PO5GHl4NB2VIRiCLzaH17scDQ=="
+                }
+            }
+        },
         {
             "version": "0.0.4",
             "channel": "beta",
             "released": "2026-12-13",
             "desc": "### Server\n- The server updates itself: the admin panel's new Server page shows this server's version, the newest release with its notes and the downloads for each system. \"Download\" fetches the build for this machine and checks its release signature and every file; \"Restart to update\" swaps the changed files and starts the new server. Settings, saves, assets, patches and logs are never touched, and the old files are put back if the new server does not start.\n- Saves an older build wrote are upgraded once, on the first start of a new version, after the `db` folder is copied aside.\n- The server runs with no internet connection. Only installing assets or patches, the download links and the check for a newer server need one, and without it they warn instead of failing.\n- A file the server does not have answers a real 404, and failed connections and cut-off answers are logged.\n- A problem report can carry the server's log, cleaned of addresses, paths and secrets.\n- Event Select notice page stays logged in now for 30 days.\n\n### Game\n- World of Illusions Ultimate: \"Gates of (summon) 2\" drops the summon's Anima (5, with a 50% and a 25% chance of 5 more each). Nothing dropped it before the level 20 gate, so every summon stopped at level 13.\n- Enhancement boards: a weapon gate stays open once its weapon was maxed, whether the weapon is still held or was sold (#5).\n- Enhancement boards: the four level gates follow the character's crystal level, as on the live game. They compared the character's own level, so a crystal at 75 could leave them shut (#14).\n- Mog's Gym: Advanced Weakness opens on a pact with Ifrit, and the conditions after it moved down one.\n- Fixed large score requirements on missions in \"Of Smoke and Mirrors\".",
-            "builds": {
-                "win-x64": {
-                    "file": "dffoo_server-0.0.4-win-x64.zip",
-                    "size": 113927694,
-                    "sha256": "c850daeeb394bbafbf5456b35ee66c92b9ae9860092dceb818126f62f81970bd",
-                    "signature": "ZKv9gAoETsgINM4gUJY103xpvAjfdBpQwWSPsPG2kPGT5iB2eWEnNrtYUVUZHMv6PkLPSSvaLNJf6X2JzVKzBw=="
-                },
-                "linux-x64": {
-                    "file": "dffoo_server-0.0.4-linux-x64.zip",
-                    "size": 106156866,
-                    "sha256": "c45132789a75b03d0e04d9d74598143052e72279cf13bf3f97fce3afe33fd344",
-                    "signature": "OgEcR0K/NOW8KA+1Ecshv6IbVmVjwwMska18frZxMSghIeaAKUICYDbGV4Fsjenw36U2tzfouCs9Ke442NYzDQ=="
-                },
-                "mac-x64": {
-                    "file": "dffoo_server-0.0.4-mac-x64.zip",
-                    "size": 103208101,
-                    "sha256": "b49680cd3dbe9c23b7adb08bb3b83177981fa0ef51bed7e2428b6b71db04d0f9",
-                    "signature": "DN8iU7IOBobMoJaNih5WehCx9YqLQLNYGKrNgvsuFomw/RfK4OHgSrf+CrL3TW2FKp7FE4xVsPnpcQ3Ro78TAQ=="
-                },
-                "mac-arm64": {
-                    "file": "dffoo_server-0.0.4-mac-arm64.zip",
-                    "size": 97476714,
-                    "sha256": "864398d332bd24a6dd38af4ec1aa009bf5f1b181919c9f88f1689c3379d334fb",
-                    "signature": "Vb252R+4P/HYf2GYLRvwUkmJTz/wBZHdpi3fA/pmchSP+7MX2JStXTu2viWmcAFaLpLTqpuUMXM0AlPzbEaQDw=="
-                }
-            }
+            "builds": {}
         }
     ]
 }
