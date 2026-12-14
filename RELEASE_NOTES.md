@@ -41,3 +41,4 @@ the admin panel's Server page. Report issues to:
 - A new build copied over an old folder rebuilds its game tables on the next start.
 
 </details>
+<a href="javascript:history.back()">Go Back</a>
