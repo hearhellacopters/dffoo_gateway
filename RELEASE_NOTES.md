@@ -4,7 +4,19 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.0.5 - 2026-12-14
+## 0.0.6 - 2026-12-15
+- Admin panel: the Server, Clients and Patches pages show notes the same way, as the Patches page does: a version or section heading over a compact list, with a server's earlier versions folded under Change history.
+- Admin panel: the Players page lists every player, including one whose devices were all moved to other players (it was missing from the page). It shows with no device: Switch Device links one to it, and Delete works on it.
+- The game's own Delete User Data button (Options) now works, and deletes nothing on the server: it resets the game on that device, so the next player starts clean, and the player you were on stays on the server and on your account. Use it before starting another player on a device that has already played: without it the new player saw the old one's opened map nodes (a new player's Chapter 1 came up fully open). Its questions are reworded to say so, with the next version of the default patches.
+- Account page: Create New Player is now New Player How To. It shows the steps (Delete User Data in the game, start, Link to Account) instead of making a player the device could not show correctly.
+- Event descriptions (the text beside an event's quest list) were rewritten in English and Japanese where they no longer held: unlock conditions the event does not have (Destined for Battle said it opened after Chapter 11), event periods and once a day limits, Link Bell costs, the Details / How to Play button most events no longer have, stickers now sold in the Dissidia Point exchange, the monthly draw tickets, and three wrong lines on where the event tokens drop (#24 of dffoo_issues). With the next version of the default patches.
+- New Year's Incursion: the gold token missions were set for every player of the live game together (the last asked for 3,000 tokens, about 130 clears alone). The goals are a sixth of that now, 10 to 500, with the same rewards; a total already past a goal completes it.
+- The We're Hair to Kill and Fell Angel token shops named their Providence Cores "undefined id 19 in type 14"; they read Providence Core now (#31 of dffoo_issues).
+- Destinies at Odds, Forgotten City, Rancor from the Woods and Soaring Phoenix events had their enemy layout fixed.
+
+<details markdown="1">
+<summary>0.0.5 - 2026-12-14</summary>
+
 - A build that is handed out, with no download, updates from the admin panel too: put the zip you were given in the server's `update` folder and the Server page offers "Install". The zip is checked against the release list before anything is unpacked. Updating from 0.0.4, put it in a folder named after the new version inside `update` (for example `update/0.0.5`) and choose "Download".
 - The server's folder has an `update` folder from the start, with a note in it: it is where the zip of a new build goes.
 - An update's zip is kept after the install, in the `update` folder, so it can be used for another copy of the server. Tick "Delete the zip file after install" on the Server page to have it removed, as on the Patches page.
@@ -15,6 +27,8 @@ the admin panel's Server page. Report issues to:
 - Gem Exchange shops: buying 5 or more of a piece of gear at once (the screen lets you pick up to 99) no longer fails with an error (#22 of dffoo_issues).
 - Bosses of the events and Abyss floors only GL ran have their own HP and stats back; they had a common enemy's (the Flan of Flan Mania! had 4,550 HP where it should have 550,000). Their score missions can be met again, 366 enemy levels over 111 events and floors (#20 and #21 of dffoo_issues). The game downloads the corrected enemy table on its next start.
 - Chocobo Token Exchange: Pandemonium's Wild Points can be bought, as every other summon's (1,000 for 3 or for 1 token); they were missing from the shop.
+
+</details>
 
 <details markdown="1">
 <summary>0.0.4 - 2026-12-13</summary>

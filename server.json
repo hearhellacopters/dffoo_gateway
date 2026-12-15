@@ -1,39 +1,46 @@
 {
     "sig": "qgyH+nKUljWokgpezwfo9/oYmj7Jpnyj37n+jqF3x9E=",
-    "version": "0.0.5",
+    "version": "0.0.6",
     "urls": [],
     "releases": [
+        {
+            "version": "0.0.6",
+            "channel": "beta",
+            "released": "2026-12-15",
+            "desc": "- Admin panel: the Server, Clients and Patches pages show notes the same way, as the Patches page does: a version or section heading over a compact list, with a server's earlier versions folded under Change history.\n- Admin panel: the Players page lists every player, including one whose devices were all moved to other players (it was missing from the page). It shows with no device: Switch Device links one to it, and Delete works on it.\n- The game's own Delete User Data button (Options) now works, and deletes nothing on the server: it resets the game on that device, so the next player starts clean, and the player you were on stays on the server and on your account. Use it before starting another player on a device that has already played: without it the new player saw the old one's opened map nodes (a new player's Chapter 1 came up fully open). Its questions are reworded to say so, with the next version of the default patches.\n- Account page: Create New Player is now New Player How To. It shows the steps (Delete User Data in the game, start, Link to Account) instead of making a player the device could not show correctly.\n- Event descriptions (the text beside an event's quest list) were rewritten in English and Japanese where they no longer held: unlock conditions the event does not have (Destined for Battle said it opened after Chapter 11), event periods and once a day limits, Link Bell costs, the Details / How to Play button most events no longer have, stickers now sold in the Dissidia Point exchange, the monthly draw tickets, and three wrong lines on where the event tokens drop (#24 of dffoo_issues). With the next version of the default patches.\n- New Year's Incursion: the gold token missions were set for every player of the live game together (the last asked for 3,000 tokens, about 130 clears alone). The goals are a sixth of that now, 10 to 500, with the same rewards; a total already past a goal completes it.\n- The We're Hair to Kill and Fell Angel token shops named their Providence Cores \"undefined id 19 in type 14\"; they read Providence Core now (#31 of dffoo_issues).\n- Destinies at Odds, Forgotten City, Rancor from the Woods and Soaring Phoenix events had their enemy layout fixed.",
+            "builds": {
+                "win-x64": {
+                    "file": "dffoo_server-0.0.6-win-x64.zip",
+                    "size": 113964605,
+                    "sha256": "54c1429c9f188017e39fbe3a6c69d40886fee4d728a5552d724d687575401085",
+                    "signature": "W1UE2/f077ktIQMHtY9d+r02zZ/r6QoaI7RDTgmqCK61xy0Yj7tmmXTUP9HNJ3oGhRcgWPgjraE+QiEo7VQKDg=="
+                },
+                "linux-x64": {
+                    "file": "dffoo_server-0.0.6-linux-x64.zip",
+                    "size": 106193342,
+                    "sha256": "9a4d61bad2290d050fa5b911db93126d4dfbb18d068e927c306d337b4266bd11",
+                    "signature": "ZG761J8j83IgHZvnBj2ZeUPUOCOVXVz+OzanpRFqTY9pKGmvcSzBHoV2aUWJXJjcUZNoNHvrl+wT/WZdPue5Cw=="
+                },
+                "mac-x64": {
+                    "file": "dffoo_server-0.0.6-mac-x64.zip",
+                    "size": 103246905,
+                    "sha256": "53ee8899099b1cfa66d22c86b0a278341aefcb50535c9f536e619ee28093ce26",
+                    "signature": "3nnLfQRz7m9jzsbMZkmZ3FQ8yTc+Rn2OiKjIqYJvNKNTKv3J4p4MYJhAY2YWehsDH8TT1Aurtp2N+fi5xzj/DQ=="
+                },
+                "mac-arm64": {
+                    "file": "dffoo_server-0.0.6-mac-arm64.zip",
+                    "size": 97497905,
+                    "sha256": "bb1cc9c9e708df155d7aa3d2941653244630a113607088d6bcb316f674e4d386",
+                    "signature": "0oCiUL0AsImtiCRsTMZ5K8R1dj/0FF2aaZvwfTiPjWECSk84xyTYNkz9BrUYLFnVHOT45o05UCD1Zd1IgqUxDA=="
+                }
+            }
+        },
         {
             "version": "0.0.5",
             "channel": "beta",
             "released": "2026-12-14",
             "desc": "- A build that is handed out, with no download, updates from the admin panel too: put the zip you were given in the server's `update` folder and the Server page offers \"Install\". The zip is checked against the release list before anything is unpacked. Updating from 0.0.4, put it in a folder named after the new version inside `update` (for example `update/0.0.5`) and choose \"Download\".\n- The server's folder has an `update` folder from the start, with a note in it: it is where the zip of a new build goes.\n- An update's zip is kept after the install, in the `update` folder, so it can be used for another copy of the server. Tick \"Delete the zip file after install\" on the Server page to have it removed, as on the Patches page.\n- Admin panel: the Server, Clients and Patches pages share the same Refresh button (Patches had none), and their General Info is shorter.\n- Artifacts: enhancing several artifacts at once for a character with free passive slots acquires as many new passives as fit (up to 7) and only asks which to replace for the rest. Before, nothing was acquired when they did not all fit, the replace screen had nothing to overwrite and could only be quit, losing them (#15 of dffoo_issues). Passives a 0.0.4 server left unacquired with slots free are acquired on the first start.\n- Costumes: a bought costume is held as a costume, for its own character only. Before, every character was drawn wearing it, and a character with no such costume sent the game back to the title with \"Game data has been updated\" (#17 of dffoo_issues). Costumes a 0.0.4 server saved are moved on the first start.\n- When the connection drops while an action is being saved (enhancing a weapon, a purchase), the game's retry now gets the original result instead of an error saying a material is not on the account. The action was saved the first time and is never done twice.\n- Gem Exchange shops: buying 5 or more of a piece of gear at once (the screen lets you pick up to 99) no longer fails with an error (#22 of dffoo_issues).\n- Bosses of the events and Abyss floors only GL ran have their own HP and stats back; they had a common enemy's (the Flan of Flan Mania! had 4,550 HP where it should have 550,000). Their score missions can be met again, 366 enemy levels over 111 events and floors (#20 and #21 of dffoo_issues). The game downloads the corrected enemy table on its next start.\n- Chocobo Token Exchange: Pandemonium's Wild Points can be bought, as every other summon's (1,000 for 3 or for 1 token); they were missing from the shop.",
-            "builds": {
-                "win-x64": {
-                    "file": "dffoo_server-0.0.5-win-x64.zip",
-                    "size": 113957195,
-                    "sha256": "b46b93102b2dde08cc6bc6302516b21f1744c3e1900f4c19f3c1c793786ccb0a",
-                    "signature": "4nTGSdyAK9Pu3lagp0WnHpVtQWOfsxjzs2vce26gytXDDn3Hz/74ajrCg0woFJcG6HZ4l1k2WNunfOAlaqeiAw=="
-                },
-                "linux-x64": {
-                    "file": "dffoo_server-0.0.5-linux-x64.zip",
-                    "size": 106188657,
-                    "sha256": "4032aedd615dd24bbffc803001827322afb74dd5bdf5779283f30b688a23dbf1",
-                    "signature": "pJUPHdc+ed31ooUCjZ3cutmQpa1bO489XDwuZtihgH+xgciYiiGbJRJjc/dYopNdjvA/Hx5IZCvc+ODIGUKHAg=="
-                },
-                "mac-x64": {
-                    "file": "dffoo_server-0.0.5-mac-x64.zip",
-                    "size": 103241240,
-                    "sha256": "acd21c11403aa5f8c3a2afc1fb49c96297045821960292af2a29b58521bcc4d1",
-                    "signature": "7sAQuBez53fPPmcyDIv2G5bHIHfS/f2k11jLC0spiv0gRczXqioPg1x+TSLLv5Xs5ZC4YAvrIl6reeCIQLY3Bw=="
-                },
-                "mac-arm64": {
-                    "file": "dffoo_server-0.0.5-mac-arm64.zip",
-                    "size": 97494231,
-                    "sha256": "8ddbd2c87ec2d3c5f211c8aa6c25b6ac9b6d1810e244bcaee61d87c306649121",
-                    "signature": "qUhx1At+PmG23BPcDqe6JJqcZ7bGiYdfGfWPirbUNzVBWDtwoO7Cmw9dJ8SI7PO5GHl4NB2VIRiCLzaH17scDQ=="
-                }
-            }
+            "builds": {}
         },
         {
             "version": "0.0.4",
