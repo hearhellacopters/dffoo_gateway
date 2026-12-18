@@ -21,17 +21,17 @@
             "game_version": "JP",
             "os": "Android",
             "client_version": "1.82.0",
-            "app_code": "dffoo-jp-android-chain-3",
-            "label": "JP 1.82.0 Android client, update 3",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)",
+            "app_code": "hellacopters-jp-android-chain-4",
+            "label": "JP 1.82.0 Android client, update 4",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
-                "mega": "https://mega.nz/file/gnoUmLQQ#qXL-BmngZEEI8JlMKGteucipGqJjcrZ7gpbb5hypEUY"
+                "mega": "https://mega.nz/file/FroCACQS#Hqcoj_cNJIxKUiyv6yBoJiWMnTucpCT79osf5bvBAl8"
             },
-            "size": 75995811,
-            "sha256": "4087c5040678a9c9c660a1b44be66729ea87eb429826f8328ff3bec9d777c85b",
+            "size": 76008099,
+            "sha256": "80dcce21d2b65f48f5d0908a9a5e3f220aa4cc0d9677b81b7750fcf3561a2f36",
             "signed": true,
-            "added": "2026-12-13"
+            "added": "2026-12-18"
         },
         {
             "game_version": "GL",
