@@ -54,18 +54,18 @@
             "game_version": "JP",
             "os": "iOS",
             "client_version": "1.82.0",
-            "app_code": "dffoo-jp-ios-chain-2",
-            "label": "JP 1.82.0 iOS client, update 2",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)",
+            "app_code": "hellacopters-jp-ios-chain-3",
+            "label": "JP 1.82.0 iOS client, update 3",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                "mega": "https://mega.nz/file/06BxQBDS#ned0TU3KZLCuyUIPas8LJ7_d6ovOSbnBP3QT3-a0Fa0",
-                "google": "https://drive.google.com/uc?export=download&id=1uXZW9RM4wgK_Ybrd-5vd6ZMHvNdI4ALf"
+                "mega": "https://mega.nz/file/VnwWFBZQ#tUQEZf9razV8oEk1H5-0vxYwQ_8mHdrLMFdBS0oI2u8",
+                "google": "https://drive.google.com/uc?export=download&id=1lctgF_oUMrsjZ1ySRejdAcW3eFBz9QEj"
             },
-            "size": 66735334,
-            "sha256": "3e8db1b1e82814713ebb01766d2037b484bebcc4ff40e0c45f1461774d3751fc",
+            "size": 66749106,
+            "sha256": "6777228a1fb51a264352135463e95927ef51ce20bd0fdac9c9c9901a8f244827",
             "signed": true,
-            "added": "2026-12-13"
+            "added": "2026-12-18"
         }
     ]
 }
