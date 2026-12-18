@@ -4,7 +4,32 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.0.6 - 2026-12-15
+## 0.0.7 - 2026-12-18
+- Summer's Chasm 1 and 2: Rising: the gold token missions asked for totals meant for every player of the live game together (up to 3,000). They now ask for 24 to 1,200, with the same rewards. Summer's Chasm 2's missions count gold tokens instead of silver, and its Rising quest now drops them (#35).
+- Events tab: event series are listed in the same order as the Events page, and each series' parts in order (Beach Bash 1, 2, Extra). Mog's Gym stays first.
+- Events page: the Abyss filter is gone (every Abyss is permanent now), and the event numbers no longer skip.
+- Enemy placement: 79 event waves now place their enemies as the same enemies stand in the permanent quests, so large enemies no longer stand inside each other or on top of the party, and lone bosses stand in the centre (#46, #48, #50, #51, #53, #55, #56, #58, #64, #65, #66, #67, #72, #73, #74).
+- Burrow of the Phoenix HARD: the first quest's boss wave has its Cray Claw back.
+- Burrow of the Phoenix, Ancient Relic of Prosperity, Storming the Citadel (NORMAL and HARD), Illusory Lighthouse and Glittering City of Gold: the gates that never opened now open once the quests before them are cleared to PERFECT, so the boss quests and treasure can be reached (#54, #59).
+- JP: the Special Series Draw 10+1 button showed "x0" gems and could not be used. It costs 5,000 gems again, and the ticket draw uses the Multi-Draw Tickets the JP gem shop sells. Tickets already bought are converted on the first start.
+- Calamity Unleashed – Blackened Will Raid shows on the Events tab with its boss gauge, like the other raids. It was only listed under Dimensions' End.
+- GL: the Crystal Quests change list shows its odds as percentages, and its top line is no longer shown twice. Three other percentages that ran into the next line are fixed too, including the Crystal Passive effect. Needs the updated default GL patch.
+- World of Illusions Spiritus: the "unique weapon allies" point missions now count characters who have a weapon of their own (they stayed at 0), and so do the missions that ask for unique weapons (#61).
+- World of Illusions Spiritus: graded quests (SPIRITUS difficulty) track grades again. The pause menu can stop and keep the grade reached, and the result screen shows it.
+- Report a Problem: a screenshot that comes out blank or all black is caught and read again a second way; if it is still blank, the page tells you instead of sending it. Reports now name the browser used. The black pictures seem to come from the browser's hardware acceleration.
+- Raids: the missions asked for about twice as many clears as intended, and four times as many with no boosted characters. Each raid's mission lists now stop at 25, with the rewards of the old 50 merged in, and a party with no boosted characters deals half the best damage instead of a quarter: about 50 clears with three boosted characters, 100 with none. Claimed missions stay claimed (#45).
+- Raids: the game froze on the Raid Results screen after a LUFENIA or SHINRYU raid quest, because the damage was too long for the screen. Every raid number is now a tenth of what it was (damage, boss HP, damage missions), so a boss takes as many clears as before and the rewards are the same. Progress already made is divided the same way on the first start (#68).
+- Despair Gathering Nearby – Planesgorger Raid: its quests are locked until the "Despair Gathering from Afar" boss has been defeated 25 times, as on the live game (which asked for 30). Tapping a locked quest says so, and the event description says it too with the next default patches (#63).
+- A Golden New Year – Golden Gigantuar Raid: the boss had ten times too much HP, and no party could get the Boosts Bonus. It now has 200,000 HP (two full Expert clears) and every character counts as boosted. A boss already past that much damage starts again at full HP (#45).
+- Event screen: Strahl in the Woods and eleven other events showed only some of their tokens (or none) beside the event, though the exchange took them all. Every token an event pays and spends is now shown with its count (#70).
+- Operation Airborne Interception: Pitch and Distorted Providence HARD: the gold token missions named another event. They now name their own.
+- Enhance Allies, Weapon Passives: the exchange button of EX and Burst weapons opened an old event's token shop. It now opens the EX and Burst Power Token Exchanges. With the updated clients, LD and FR weapons get a button too, and the panel shows your LD and FR Power Tokens.
+- New shop: Gem Exchange (★4 Weapons), every ★4 weapon for 10 gems, up to 4 of each, like the ★4 armor one. Its button on the Weapon Passives panel needs the updated clients and default patches.
+- Power & Magic's Chasm Theta: Rising: the 175,000 score mission asked for 1,750,000.
+
+<details markdown="1">
+<summary>0.0.6 - 2026-12-15</summary>
+
 - Admin panel: the Server, Clients and Patches pages show notes in the same layout, with a server's earlier versions folded under Change history.
 - Admin panel: the Players page lists every player, including one whose devices were all moved to other players. It shows with no device: Switch Device links one to it, and Delete works on it.
 - The game's Delete User Data button (Options) now works and deletes nothing on the server: it resets the game on that device, and the player stays on the server and on your account. Use it before starting another player on a device that has already played; without it, the new player saw the old player's opened map nodes.
@@ -13,6 +38,8 @@ the admin panel's Server page. Report issues to:
 - New Year's Incursion: the gold token missions asked for totals meant for every player of the live game together. They now ask for 10 to 500, with the same rewards.
 - The We're Hair to Kill and Fell Angel token shops show Providence Cores by name; the name was broken (#31).
 - Destinies at Odds, Forgotten City, Rancor from the Woods and Soaring Phoenix: enemy layouts fixed.
+
+</details>
 
 <details markdown="1">
 <summary>0.0.5 - 2026-12-14</summary>
