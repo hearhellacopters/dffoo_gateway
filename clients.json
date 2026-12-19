@@ -5,67 +5,67 @@
             "game_version": "GL",
             "os": "Android",
             "client_version": "1.35.1",
-            "app_code": "hellacopters-gl-android-chain-4",
-            "label": "GL 1.35.1 Android client, update 4",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts",
+            "app_code": "hellacopters-gl-android-chain-5",
+            "label": "GL 1.35.1 Android client, update 5",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
-                "mega": "https://mega.nz/file/FuAjjTJS#PwaW_Gk5gwGIzbwhgGJ11Iw7GG5h50A3aucMP5nx03Q"
+                "mega": "https://mega.nz/file/syhymBpB#_dQdwE_6IdP-t4-7rFwcutmDVGRAJXPXzq-87jAv4lM"
             },
             "size": 83379629,
-            "sha256": "3bdfb7c1c5fede624f362b7f3b0873a4f4e2f8fb63de0ec6943bc74d9b809c7b",
+            "sha256": "4b1e989d47bb28bba9c9a5952cc17ebb3adc6ed5da505a61d5228b6954a25899",
             "signed": true,
-            "added": "2026-12-18"
+            "added": "2026-12-19"
         },
         {
             "game_version": "JP",
             "os": "Android",
             "client_version": "1.82.0",
-            "app_code": "hellacopters-jp-android-chain-4",
-            "label": "JP 1.82.0 Android client, update 4",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts",
+            "app_code": "hellacopters-jp-android-chain-5",
+            "label": "JP 1.82.0 Android client, update 5",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
-                "mega": "https://mega.nz/file/FroCACQS#Hqcoj_cNJIxKUiyv6yBoJiWMnTucpCT79osf5bvBAl8"
+                "mega": "https://mega.nz/file/8nYGHapS#y_0W9-BgtkJkC0eZqu0CWLVJJqhAnlx-qxe1St8tnno"
             },
             "size": 76008099,
-            "sha256": "80dcce21d2b65f48f5d0908a9a5e3f220aa4cc0d9677b81b7750fcf3561a2f36",
+            "sha256": "8916306b996ae1804ed5fb52a23fd3dc542ca3e0fcce18493aaed0e4a5f65849",
             "signed": true,
-            "added": "2026-12-18"
+            "added": "2026-12-19"
         },
         {
             "game_version": "GL",
             "os": "iOS",
             "client_version": "1.35.1",
-            "app_code": "hellacopters-gl-ios-chain-3",
-            "label": "GL 1.35.1 iOS client, update 3",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts",
+            "app_code": "hellacopters-gl-ios-chain-4",
+            "label": "GL 1.35.1 iOS client, update 4",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                "mega": "https://mega.nz/file/1jImxQ4T#NPBBNxN2gDWO71cBhtX7uWLRUlEceI1POiM0q9p2kNE",
-                "google": "https://drive.google.com/uc?export=download&id=1gyBOzTAMk4_fJXkXxkQZsqwvIgIcH-e3"
+                "mega": "https://mega.nz/file/pjQwQCKD#8NBEaSryRCrcrmABqaLC4odyo0PbLvlVva6ugAnFGWQ",
+                "google": "https://drive.google.com/uc?export=download&id=1CcPVMbsMFGm3TfzXlA1HvXFakUGvGJGJ"
             },
             "size": 71476725,
-            "sha256": "15e38786202eb6472d694f1fa98aa575e0a4c792e1d35ead19f0c23432431eb7",
+            "sha256": "b338ea0d4f69c7b87d87b2f44593e00d23294c25efb11b660191b52ed00584ae",
             "signed": true,
-            "added": "2026-12-18"
+            "added": "2026-12-19"
         },
         {
             "game_version": "JP",
             "os": "iOS",
             "client_version": "1.82.0",
-            "app_code": "hellacopters-jp-ios-chain-3",
-            "label": "JP 1.82.0 iOS client, update 3",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts",
+            "app_code": "hellacopters-jp-ios-chain-4",
+            "label": "JP 1.82.0 iOS client, update 4",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                "mega": "https://mega.nz/file/VnwWFBZQ#tUQEZf9razV8oEk1H5-0vxYwQ_8mHdrLMFdBS0oI2u8",
-                "google": "https://drive.google.com/uc?export=download&id=1lctgF_oUMrsjZ1ySRejdAcW3eFBz9QEj"
+                "mega": "https://mega.nz/file/IngVSAIS#j8z5rRZOxCkE3CtTmhb7tlDt-jJhSqtU0I4E_9fYjAk",
+                "google": "https://drive.google.com/uc?export=download&id=1YhMZ2vMB1iRWCYfkSBj_n5ET71ojs6kD"
             },
             "size": 66749106,
-            "sha256": "6777228a1fb51a264352135463e95927ef51ce20bd0fdac9c9c9901a8f244827",
+            "sha256": "4609b0c0a92d9640a2d1a4a120ca904a5196071ed9f9775190459fb94cce63ff",
             "signed": true,
-            "added": "2026-12-18"
+            "added": "2026-12-19"
         }
     ]
 }
