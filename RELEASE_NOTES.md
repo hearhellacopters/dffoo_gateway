@@ -4,7 +4,21 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.0.7 - 2026-12-18
+## 0.0.8 - 2026-12-19
+- Despair Gathering Nearby – Planesgorger Raid: tapping the locked CHAOS quest opened an empty box. It now says the quest opens once the "Despair Gathering from Afar" boss has been defeated 25 times.
+- Token Challenge events with Crucibles (Black Wings Bringing Death and the others built like Dimensions' End): the final Reckoning quest no longer restricts characters. Its party no longer resets a Crucible or shows as restricted there. Each Crucible still needs its own party, as the event says (#77).
+- Events page: an event with a dungeon map read "cleared 29 / 162" with nothing left to do, because the map's paths, walls and gates were counted as quests. The total now counts only what you clear (battles, talk points and treasure chests), so a finished event shows as complete (#87).
+- A finished chapter or event with gates on its map stopped short of 100% complete, and World of Illusions Ultimate, Ancient Relic of Prosperity and Storming the Citadel were never counted as cleared. A gate now counts as cleared once it opens. For one finished before this update, open its map once (#86).
+- Enemy placement: 43 more event waves no longer have large enemies standing inside each other, including From the Forest's Depths, Ancient Relic of Prosperity HARD, Storming the Citadel and Black Wings Bringing Death HARD. In Burrow of the Phoenix HARD, a CHAOS quest's moth is back in the first wave (#78, #79, #80, #81, #82, #83, #84, #85, #88, #90, #91, #92, #93, #94, #106, #107).
+- Enemy placement: the Argent Officiant and Greatest Malboro pairs of Storming the Citadel (NORMAL and HARD) and The Mage in the Castle no longer stand bunched together or on top of the party, so attacks no longer clip into the party (#96, #97, #98, #99, #100, #102, #103, #104, #105).
+- Gear: new weapons and armor went to the present box while the game still showed room ("Gear 632 / 900"). The server counted every piece; it now counts as the game does, where realized weapons and armor (EX+, BT+ and both realized armors) and Ultima weapons take no slot. Gear waiting in the present box can be received (#101).
+- Dimensions' End: Order and Pathos: after a tier was cleared to PERFECT, the bridge to the next tier only appeared after restarting the game. It is now built as soon as you return to the map (#109).
+- Summon boards: a summon passive was refused when the character's own weapon or armor passive was mistaken for it. Ultimecia could not learn Ramuh Base Guard Up, and Cor could not learn Odin Base Attack Up. The same mix-up kept a few maxed weapons and armor from teaching their passive, Rem's and Vaan's EX weapons among them; those passives are added when the server updates (#111, #18).
+- GL: the fully upgraded FR abilities of Irvine (Thunder Shot) and the ability Unwavering Trust showed their name as boxes. The names are in English now, and Thunder Shot's last force time effect lists the HP damage boost it was missing.
+
+<details markdown="1">
+<summary>0.0.7 - 2026-12-18</summary>
+
 - Summer's Chasm 1 and 2: Rising: the gold token missions asked for totals meant for every player of the live game together (up to 3,000). They now ask for 24 to 1,200, with the same rewards. Summer's Chasm 2's missions count gold tokens instead of silver, and its Rising quest now drops them (#35).
 - Events tab: event series are listed in the same order as the Events page, and each series' parts in order (Beach Bash 1, 2, Extra). Mog's Gym stays first.
 - Events page: the Abyss filter is gone (every Abyss is permanent now), and the event numbers no longer skip.
@@ -26,6 +40,8 @@ the admin panel's Server page. Report issues to:
 - Enhance Allies, Weapon Passives: the exchange button of EX and Burst weapons opened an old event's token shop. It now opens the EX and Burst Power Token Exchanges. With the updated clients, LD and FR weapons get a button too, and the panel shows your LD and FR Power Tokens.
 - New shop: Gem Exchange (★4 Weapons), every ★4 weapon for 10 gems, up to 4 of each, like the ★4 armor one. Its button on the Weapon Passives panel needs the updated clients and default patches.
 - Power & Magic's Chasm Theta: Rising: the 175,000 score mission asked for 1,750,000.
+
+</details>
 
 <details markdown="1">
 <summary>0.0.6 - 2026-12-15</summary>

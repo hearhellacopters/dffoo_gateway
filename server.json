@@ -1,39 +1,46 @@
 {
     "sig": "qgyH+nKUljWokgpezwfo9/oYmj7Jpnyj37n+jqF3x9E=",
-    "version": "0.0.7",
+    "version": "0.0.8",
     "urls": [],
     "releases": [
+        {
+            "version": "0.0.8",
+            "channel": "beta",
+            "released": "2026-12-19",
+            "desc": "- Despair Gathering Nearby – Planesgorger Raid: tapping the locked CHAOS quest opened an empty box. It now says the quest opens once the \"Despair Gathering from Afar\" boss has been defeated 25 times.\n- Token Challenge events with Crucibles (Black Wings Bringing Death and the others built like Dimensions' End): the final Reckoning quest no longer restricts characters. Its party no longer resets a Crucible or shows as restricted there. Each Crucible still needs its own party, as the event says (#77).\n- Events page: an event with a dungeon map read \"cleared 29 / 162\" with nothing left to do, because the map's paths, walls and gates were counted as quests. The total now counts only what you clear (battles, talk points and treasure chests), so a finished event shows as complete (#87).\n- A finished chapter or event with gates on its map stopped short of 100% complete, and World of Illusions Ultimate, Ancient Relic of Prosperity and Storming the Citadel were never counted as cleared. A gate now counts as cleared once it opens. For one finished before this update, open its map once (#86).\n- Enemy placement: 43 more event waves no longer have large enemies standing inside each other, including From the Forest's Depths, Ancient Relic of Prosperity HARD, Storming the Citadel and Black Wings Bringing Death HARD. In Burrow of the Phoenix HARD, a CHAOS quest's moth is back in the first wave (#78, #79, #80, #81, #82, #83, #84, #85, #88, #90, #91, #92, #93, #94, #106, #107).\n- Enemy placement: the Argent Officiant and Greatest Malboro pairs of Storming the Citadel (NORMAL and HARD) and The Mage in the Castle no longer stand bunched together or on top of the party, so attacks no longer clip into the party (#96, #97, #98, #99, #100, #102, #103, #104, #105).\n- Gear: new weapons and armor went to the present box while the game still showed room (\"Gear 632 / 900\"). The server counted every piece; it now counts as the game does, where realized weapons and armor (EX+, BT+ and both realized armors) and Ultima weapons take no slot. Gear waiting in the present box can be received (#101).\n- Dimensions' End: Order and Pathos: after a tier was cleared to PERFECT, the bridge to the next tier only appeared after restarting the game. It is now built as soon as you return to the map (#109).\n- Summon boards: a summon passive was refused when the character's own weapon or armor passive was mistaken for it. Ultimecia could not learn Ramuh Base Guard Up, and Cor could not learn Odin Base Attack Up. The same mix-up kept a few maxed weapons and armor from teaching their passive, Rem's and Vaan's EX weapons among them; those passives are added when the server updates (#111, #18).\n- GL: the fully upgraded FR abilities of Irvine (Thunder Shot) and the ability Unwavering Trust showed their name as boxes. The names are in English now, and Thunder Shot's last force time effect lists the HP damage boost it was missing.",
+            "builds": {
+                "win-x64": {
+                    "file": "dffoo_server-0.0.8-win-x64.zip",
+                    "size": 113965538,
+                    "sha256": "142ca83285b848ff40b26a7e7d5eb8cca5ff385599392d346a4e41850adbb0d0",
+                    "signature": "RenmhI2bML1HjkV/O20Nv3bTPI7bW4pg1Z+Q2KcKC2ZG6AYg3txXIiQ6xBlr3sB98rO3qhKuKTBvNlMju05WCQ=="
+                },
+                "linux-x64": {
+                    "file": "dffoo_server-0.0.8-linux-x64.zip",
+                    "size": 106196850,
+                    "sha256": "d111f30f0ebaa4a67b69a79137527c83512b41cff880e821db23131e78cd7a21",
+                    "signature": "pt9la67mMHuuK2UXxd5noJ5zB0G12ljDoCrOVzpcqA8JZC3FbCsFvn3F1MqVjWu7Upkyai1TXOAtCW+XYvm6Dg=="
+                },
+                "mac-x64": {
+                    "file": "dffoo_server-0.0.8-mac-x64.zip",
+                    "size": 103249431,
+                    "sha256": "57a39ee0ed045066b8eb96c1f4583bd753da943d85a2138ec84ced319672ab80",
+                    "signature": "SfbUrKyXYfIuEUZ+Pz2wOxbgjxZolO6C9NNMzwuqqOv8J2mMw9D/jzv1W8C/NofwGAcj70boxlDnRLl6Qzy1Dw=="
+                },
+                "mac-arm64": {
+                    "file": "dffoo_server-0.0.8-mac-arm64.zip",
+                    "size": 97477321,
+                    "sha256": "f43a73edd05d54f58e4ee0b71500ece20c0637c6e4751993e46e39cebcb9dd87",
+                    "signature": "7Z3/v6zV4wkPHOrblS5XxMYExFG6tUV5AWaJmcHJx/RAwXGp32SRUE1mwsKAym6QSCPz2e41Z9pm5vyum9vACg=="
+                }
+            }
+        },
         {
             "version": "0.0.7",
             "channel": "beta",
             "released": "2026-12-18",
             "desc": "- Summer's Chasm 1 and 2: Rising: the gold token missions asked for totals meant for every player of the live game together (up to 3,000). They now ask for 24 to 1,200, with the same rewards. Summer's Chasm 2's missions count gold tokens instead of silver, and its Rising quest now drops them (#35).\n- Events tab: event series are listed in the same order as the Events page, and each series' parts in order (Beach Bash 1, 2, Extra). Mog's Gym stays first.\n- Events page: the Abyss filter is gone (every Abyss is permanent now), and the event numbers no longer skip.\n- Enemy placement: 79 event waves now place their enemies as the same enemies stand in the permanent quests, so large enemies no longer stand inside each other or on top of the party, and lone bosses stand in the centre (#46, #48, #50, #51, #53, #55, #56, #58, #64, #65, #66, #67, #72, #73, #74).\n- Burrow of the Phoenix HARD: the first quest's boss wave has its Cray Claw back.\n- Burrow of the Phoenix, Ancient Relic of Prosperity, Storming the Citadel (NORMAL and HARD), Illusory Lighthouse and Glittering City of Gold: the gates that never opened now open once the quests before them are cleared to PERFECT, so the boss quests and treasure can be reached (#54, #59).\n- JP: the Special Series Draw 10+1 button showed \"x0\" gems and could not be used. It costs 5,000 gems again, and the ticket draw uses the Multi-Draw Tickets the JP gem shop sells. Tickets already bought are converted on the first start.\n- Calamity Unleashed – Blackened Will Raid shows on the Events tab with its boss gauge, like the other raids. It was only listed under Dimensions' End.\n- GL: the Crystal Quests change list shows its odds as percentages, and its top line is no longer shown twice. Three other percentages that ran into the next line are fixed too, including the Crystal Passive effect. Needs the updated default GL patch.\n- World of Illusions Spiritus: the \"unique weapon allies\" point missions now count characters who have a weapon of their own (they stayed at 0), and so do the missions that ask for unique weapons (#61).\n- World of Illusions Spiritus: graded quests (SPIRITUS difficulty) track grades again. The pause menu can stop and keep the grade reached, and the result screen shows it.\n- Report a Problem: a screenshot that comes out blank or all black is caught and read again a second way; if it is still blank, the page tells you instead of sending it. Reports now name the browser used. The black pictures seem to come from the browser's hardware acceleration.\n- Raids: the missions asked for about twice as many clears as intended, and four times as many with no boosted characters. Each raid's mission lists now stop at 25, with the rewards of the old 50 merged in, and a party with no boosted characters deals half the best damage instead of a quarter: about 50 clears with three boosted characters, 100 with none. Claimed missions stay claimed (#45).\n- Raids: the game froze on the Raid Results screen after a LUFENIA or SHINRYU raid quest, because the damage was too long for the screen. Every raid number is now a tenth of what it was (damage, boss HP, damage missions), so a boss takes as many clears as before and the rewards are the same. Progress already made is divided the same way on the first start (#68).\n- Despair Gathering Nearby – Planesgorger Raid: its quests are locked until the \"Despair Gathering from Afar\" boss has been defeated 25 times, as on the live game (which asked for 30). Tapping a locked quest says so, and the event description says it too with the next default patches (#63).\n- A Golden New Year – Golden Gigantuar Raid: the boss had ten times too much HP, and no party could get the Boosts Bonus. It now has 200,000 HP (two full Expert clears) and every character counts as boosted. A boss already past that much damage starts again at full HP (#45).\n- Event screen: Strahl in the Woods and eleven other events showed only some of their tokens (or none) beside the event, though the exchange took them all. Every token an event pays and spends is now shown with its count (#70).\n- Operation Airborne Interception: Pitch and Distorted Providence HARD: the gold token missions named another event. They now name their own.\n- Enhance Allies, Weapon Passives: the exchange button of EX and Burst weapons opened an old event's token shop. It now opens the EX and Burst Power Token Exchanges. With the updated clients, LD and FR weapons get a button too, and the panel shows your LD and FR Power Tokens.\n- New shop: Gem Exchange (★4 Weapons), every ★4 weapon for 10 gems, up to 4 of each, like the ★4 armor one. Its button on the Weapon Passives panel needs the updated clients and default patches.\n- Power & Magic's Chasm Theta: Rising: the 175,000 score mission asked for 1,750,000.",
-            "builds": {
-                "win-x64": {
-                    "file": "dffoo_server-0.0.7-win-x64.zip",
-                    "size": 113948657,
-                    "sha256": "09405e09a04772681241ea91861a6514ec8a99e6f5b2782ccb1c8de70b1f3d22",
-                    "signature": "VT33hp7//Qh2ExjmUGo/xS9DplXo107Yq/rKkpTL5mdzHrJnEpt5frj2k34eMr8I8M8ncNMMBIQIqUtnWROsAQ=="
-                },
-                "linux-x64": {
-                    "file": "dffoo_server-0.0.7-linux-x64.zip",
-                    "size": 106180993,
-                    "sha256": "9ba67cd4f6aa20adfc4dd7bd8288d841356e062ac2060249f6e2bb8642a54195",
-                    "signature": "aP+ptUTACSSmNMJ7AwqaJh2Kuh9h2lSlz8JT0nrQQacF73hQ2ISmk+o3mz7Q1ITF6aQVfgpWeac1VXChoNM8Cg=="
-                },
-                "mac-x64": {
-                    "file": "dffoo_server-0.0.7-mac-x64.zip",
-                    "size": 103232837,
-                    "sha256": "f27336f23e324262436ceed9665404f0f4749eb3dfeb04eed746e576fa6d9199",
-                    "signature": "ubu+FUl59KmE/wJ77rOx5V8/I7BrclQLo8/IooVYSv82pIvZL/xsPklDZXjIueCqM7M8oRO0kDKnus9CgBl9CQ=="
-                },
-                "mac-arm64": {
-                    "file": "dffoo_server-0.0.7-mac-arm64.zip",
-                    "size": 97470008,
-                    "sha256": "560d3073fb3cbc7a3fb94ac0307b3bebab12f7d76e388b454b88dcc4cdb224fd",
-                    "signature": "yLWP7GkpUXj/IOXBIH+YRF7yS6pg1cK0/aFEdUi8ubmbtZHMu977Irvfu4pI3Om7HdgpzrnAczyo4mQiNoohAw=="
-                }
-            }
+            "builds": {}
         },
         {
             "version": "0.0.6",
