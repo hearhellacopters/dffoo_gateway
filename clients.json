@@ -54,18 +54,18 @@
             "game_version": "JP",
             "os": "iOS",
             "client_version": "1.82.0",
-            "app_code": "hellacopters-jp-ios-chain-4",
-            "label": "JP 1.82.0 iOS client, update 4",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
+            "app_code": "hellacopters-jp-ios-chain-5",
+            "label": "JP 1.82.0 iOS client, update 5",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Removed the Records button from the Options list (it only opened Game Center)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Loading screens: every picture can show from the start, with two new ones of Garland and the Warrior of Light\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- The text box shows while you type with any keyboard, including the floating and hardware ones on iPad",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                "mega": "https://mega.nz/file/IngVSAIS#j8z5rRZOxCkE3CtTmhb7tlDt-jJhSqtU0I4E_9fYjAk",
-                "google": "https://drive.google.com/uc?export=download&id=1YhMZ2vMB1iRWCYfkSBj_n5ET71ojs6kD"
+                "mega": "https://mega.nz/file/RmAClACL#K4NQ-wnk7e_WOJHZU-ml-ViiaL201qOeYvu4T-vIlhY",
+                "google": "https://drive.google.com/uc?export=download&id=1TI4viTeg2k4LhUgyijuokLbijL_6bO3J"
             },
-            "size": 66749106,
-            "sha256": "4609b0c0a92d9640a2d1a4a120ca904a5196071ed9f9775190459fb94cce63ff",
+            "size": 66113138,
+            "sha256": "c108167fbab0aae33a79b7b01e46a7d161556dc6f74db9f8eb12a65673526bad",
             "signed": true,
-            "added": "2026-12-19"
+            "added": "2026-12-21"
         }
     ]
 }
