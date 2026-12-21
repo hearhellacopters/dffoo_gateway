@@ -37,18 +37,18 @@
             "game_version": "GL",
             "os": "iOS",
             "client_version": "1.35.1",
-            "app_code": "hellacopters-gl-ios-chain-4",
-            "label": "GL 1.35.1 iOS client, update 4",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
+            "app_code": "hellacopters-gl-ios-chain-5",
+            "label": "GL 1.35.1 iOS client, update 5",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Removed the Records button from the Options list (it only opened Game Center)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens: every picture can show from the start, with JP's four extra ones and two new ones of Garland and the Warrior of Light\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- The text box shows while you type with any keyboard, including the floating and hardware ones on iPad",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                "mega": "https://mega.nz/file/pjQwQCKD#8NBEaSryRCrcrmABqaLC4odyo0PbLvlVva6ugAnFGWQ",
-                "google": "https://drive.google.com/uc?export=download&id=1CcPVMbsMFGm3TfzXlA1HvXFakUGvGJGJ"
+                "mega": "https://mega.nz/file/9ipnGaSR#L_weQ87AyXDO9cBKnpK7dqxKfFCRJCNJNq_eqKso0H0",
+                "google": "https://drive.google.com/uc?export=download&id=1mfsFpVMlPoPr50oYtiUooJM01HoMis2-"
             },
-            "size": 71476725,
-            "sha256": "b338ea0d4f69c7b87d87b2f44593e00d23294c25efb11b660191b52ed00584ae",
+            "size": 71324074,
+            "sha256": "2b7b5bd271eaab6b38468fbaa421cf76b1f0304d19da904f38abe8709a5ad1b1",
             "signed": true,
-            "added": "2026-12-19"
+            "added": "2026-12-21"
         },
         {
             "game_version": "JP",
