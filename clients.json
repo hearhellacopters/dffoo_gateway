@@ -5,17 +5,17 @@
             "game_version": "GL",
             "os": "Android",
             "client_version": "1.35.1",
-            "app_code": "hellacopters-gl-android-chain-5",
-            "label": "GL 1.35.1 Android client, update 5",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens include JP's four extra pictures\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards",
+            "app_code": "hellacopters-gl-android-chain-6",
+            "label": "GL 1.35.1 Android client, update 6",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Removed the Records button from the Options list (it only opened Google Play Games)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens: every picture can show from the start, with JP's four extra ones and two new ones of Garland and the Warrior of Light\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_gl.apk",
-                "mega": "https://mega.nz/file/syhymBpB#_dQdwE_6IdP-t4-7rFwcutmDVGRAJXPXzq-87jAv4lM"
+                "mega": "https://mega.nz/file/4yoXFbKI#UF1Un7AOREjwMLYgJ4TWGoDjyMGNQWr6UT3XiidJ7Vw"
             },
-            "size": 83379629,
-            "sha256": "4b1e989d47bb28bba9c9a5952cc17ebb3adc6ed5da505a61d5228b6954a25899",
+            "size": 81458605,
+            "sha256": "e27abafdb83c3df9753c9541d1e08d020caed0c366259213843bfc0749310d4b",
             "signed": true,
-            "added": "2026-12-19"
+            "added": "2026-12-21"
         },
         {
             "game_version": "JP",
