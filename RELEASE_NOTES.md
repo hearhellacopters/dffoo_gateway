@@ -4,7 +4,35 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.0.8 - 2026-12-19
+## 0.1.0 - 2026-12-21
+- The beta begins. Every account gets a Beta Starter Package in its present box, once, the next time it reaches the home screen: 1,000,000 gems and gil, enhancement points, 500 Skip-Quest Tickets, Guard, Power, High Guard and Bloom Tokens, Power Stones, EX orbs, the Ultima weapon materials and Bloom Fragments. Accounts from the alpha get it too. An amount you could not hold all of is cut to what fits.
+- The alpha's Add Items page and the alpha test board are gone, with their settings on the admin panel.
+- A beta server always keeps a full log (the debug level), whatever its log setting says, so problem reports carry everything needed. Its folder of request traces is kept to the newest 1 GB.
+- Harvest Madness Pt. 1: Lich and the Kraken no longer stand on top of the party in any of its quests (#114).
+- Story chapters from Act 2 on (Act 2 Finale to the Final Chapter): a finished chapter stopped short of 100% complete on Normal and Hard, so its map never showed Complete. The quest lists on these maps now count once their battles are done. For a chapter finished before this update, open its map once (#115).
+- Reminiscence: Conflict EX: the music of the last two battles was the wrong way round.
+- Invaders from Distant Seas: with co-op off, the three [Co-op] quests had Begin greyed out. They now run solo as six-warrior quests, and the CHAOS mission "with a party of 3 boosted allies and without using friend support" can now be met in a six-warrior party with three of its allies boosted (#116).
+- Event token exchanges: the Skip-Quest Tickets they sold are Reset Stones now, at the same prices. Skip-Quest Tickets are sold in the Dissidia Points exchange instead, right after the Ally Costume Token, for 500 Dissidia Points.
+- Hallowed Depths [Co-op]: the two Deathgaze no longer stand inside each other (#118).
+- Crevasse: Grace Descending (NORMAL and HARD): the two Guardians of Pt. 5 no longer stand on the same spot, and HARD Pt. 6 has both Sanctuary Keepers in its last battle, as NORMAL does (#120).
+- Mission Quests: Spring Campaign and Crystal Room Support Campaign 2: their quests could only be cleared to COMPLETE, so the "cleared to PERFECT" missions could never be met. Clearing a quest with every mission met now gives PERFECT. A quest cleared before this update needs one more clear like that (#121).
+- World of Illusions Spiritus: from the 11th Spiritus Mission claimed in a field, each now pays 3 Draw Tickets, as the line under the mission list says. They kept paying Affinity Spirits and a Spiritus Key, and the ten keys before them already open every chest (#123).
+- Gear: fully enhancing an FR weapon (3 limit breaks and max level) now gives 2 Force Stones, as it did on live. Weapons maxed before this update do not get them (#122).
+- G Token Exchange (Special Title Draw): now sells 20 High Guard Tokens for 200 G tokens.
+- The admin panel now walks a new install through its setup: a Getting started list on Home ticks off each step (reading the guide, game files, Default patch, the game connecting, your account), and a new Guide page shows the user guide that comes with the build, with no internet needed.
+- The guide now explains making an account and choosing limited-time events, and names the game's menus in English and Japanese. The Event Select page's login says where in the game an account is made.
+- CREVASSE: its event description no longer promises a status badge, Ultima Nuggets and enhancement points, or a Hard mode, none of which it has. It now names Draw Tickets, Providence Cores and High Power Stones. Shows once the Default patches are updated.
+- Dare to Defy: the two Cray Claws no longer stand on the same spot (#127), and the Lunatic Sweepers no longer hide under the Disaster Machine (#128). The same fix for the Cray Claw Raid's crab pairs and the Disaster Machine battle in Dimensions' End: Transcendence.
+- World of Illusions Spiritus: six of the "Form a party with ... allies" missions (Spiritus: Shiva, Ifrit and Leviathan) checked the party against another colour, weapon or series than the one shown, so a party that fit them earned no points. They now count the goal the game shows (#130).
+- World of Illusions Spiritus: Shiva's CHAOS and LUFENIA quests paid each other's points, and Diabolos' CHAOS paid less than the other fields. Both now pay what the rest do.
+- Armour exchanges: a 70 CP armour or final tier piece can be bought once its base piece was maxed, even after selling it (#131).
+- Completing a LUFENIA+ quest now also completes its LUFENIA quest and pays what that quest still owed, as the game says. The same goes for the other quests the game links this way, such as Dare to Defy's (#129).
+- Some battles played no music, or kept the last battle's: Dimensions' End: Entropy Tier 20 and 36 other battle waves skipped the boss's run up to the party, which starts the music. The bosses run up again (#132).
+- "The time on the device currently being used has been changed" no longer comes up when the device was asleep or the connection was slow for a moment (seen on iPad).
+
+<details markdown="1">
+<summary>0.0.8 - 2026-12-19</summary>
+
 - Despair Gathering Nearby – Planesgorger Raid: tapping the locked CHAOS quest opened an empty box. It now says the quest opens once the "Despair Gathering from Afar" boss has been defeated 25 times.
 - Token Challenge events with Crucibles (Black Wings Bringing Death and the others built like Dimensions' End): the final Reckoning quest no longer restricts characters. Its party no longer resets a Crucible or shows as restricted there. Each Crucible still needs its own party, as the event says (#77).
 - Events page: an event with a dungeon map read "cleared 29 / 162" with nothing left to do, because the map's paths, walls and gates were counted as quests. The total now counts only what you clear (battles, talk points and treasure chests), so a finished event shows as complete (#87).
@@ -15,6 +43,8 @@ the admin panel's Server page. Report issues to:
 - Dimensions' End: Order and Pathos: after a tier was cleared to PERFECT, the bridge to the next tier only appeared after restarting the game. It is now built as soon as you return to the map (#109).
 - Summon boards: a summon passive was refused when the character's own weapon or armor passive was mistaken for it. Ultimecia could not learn Ramuh Base Guard Up, and Cor could not learn Odin Base Attack Up. The same mix-up kept a few maxed weapons and armor from teaching their passive, Rem's and Vaan's EX weapons among them; those passives are added when the server updates (#111, #18).
 - GL: the fully upgraded FR abilities of Irvine (Thunder Shot) and the ability Unwavering Trust showed their name as boxes. The names are in English now, and Thunder Shot's last force time effect lists the HP damage boost it was missing.
+
+</details>
 
 <details markdown="1">
 <summary>0.0.7 - 2026-12-18</summary>
