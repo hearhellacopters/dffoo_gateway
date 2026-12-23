@@ -1,39 +1,40 @@
 {
     "sig": "qgyH+nKUljWokgpezwfo9/oYmj7Jpnyj37n+jqF3x9E=",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "urls": [],
     "releases": [
+        {
+            "version": "0.1.1",
+            "channel": "beta",
+            "released": "2026-12-23",
+            "desc": "- Draws: a pull that needs more free gear slots than you have is now refused with a message, and nothing is spent. Before, the weapons that did not fit went to the present box but still showed in your bag until a restart, and enhancing one sent the game back to the title (#137).\n- Casting an Ultima weapon with a full bag now puts it in your bag, since Ultima weapons take no gear slot. It went to the present box before. One already waiting there can be received with a full bag.\n- Rewards that go to the present box because you are full were counted twice in the window: a Spiritus Mission paying 3 Draw Tickets showed 6. Only 3 were ever paid, and the window now says 3. The same is fixed for daily and panel missions, summon boards and selling gear (#135, #136).\n- Gem Shop: after buying Multi-Draw Tickets, the number held showed only what you just bought (10 or 1) until you used one or restarted. It now shows your real total. No tickets were lost (#138).\n- Abyss: the Hard Mode rewards of A New Episode, and the rewards of the Perfectum Sub floors, stayed at 0 however often their quests were cleared. They now count. For quests cleared before this update, open that floor's map once and the rewards can be received (#151).\n- Act 3 Ch. 5, 6, 10, the Finale and the Interlude, and 33 Lost Chapters and Intersecting Wills: a finished chapter stopped short of 100% on Normal, so it read Cleared and never Complete. Clearing its LUFENIA and SHINRYU quests on Hard now completes both. For a chapter finished before this update, open its map once (#153).\n- Story chapters from Act 2 on: some gates stayed shut for a player on Hard until the chapter was also opened on Normal, such as Act 3 Finale's gate asking for 11-15 Approaching Storm. Clearing what a gate asks for on either difficulty now opens it (#152).\n- Glittering City of Gold: the gate to the LUFENIA quests asked for one of the quests behind it, so it could never open. It now opens on PERFECT of the CHAOS (Red, Black, White) quest. If you already have that, open the map again (#150).\n- Illusory Lighthouse and Glittering City of Gold: the bosses fought in pairs no longer stand inside each other or on top of the party (#141, #142, #143, #144, #145, #146, #149).\n- Glittering City of Gold: Black Gates and White Gates had one of their two bosses a battle early. Both bosses are now fought together in the last battle (#147, #148).\n- The same mistake is fixed in four quests of Crimson Arms: Pitch, Transcendence Tier 13's Reckoning and New Year Mission Quest II: their enemies now come in the right battles.\n- Rubicante: the passive from the 2nd limit break of his EX weapon was blank and did nothing. It is now Inferno Buff Longer: Inferno gives Face me at full strength! and Rubicante, Autarch of Flame for 3 turns, and for 6 turns with the passive. With the weapon at 2 limit breaks or more, nothing changes in battle.\n- Light of Hope: nothing gave this token, so the Light of Hope Exchange could not be used. A new mission, clearing 11-40 All Will Become Nothing in Act 3 Finale, Pt. 2 on Normal, now gives one. If you already cleared it, clear any quest in the Act 3 Finale once and the mission can be received (#155).\n- Act 3 Finale, Pt. 2: the two missions for 11-40 All Will Become Nothing SHINRYU were met by the CHAOS quest. They now ask for the SHINRYU quest. Rewards already received are kept.",
+            "builds": {
+                "win-x64": {
+                    "file": "dffoo_server-0.1.1-win-x64.zip",
+                    "size": 113493804,
+                    "sha256": "1d90230897d98340715c10023817017241c85b0b70e66d17f3ff2556a8a0c361",
+                    "signature": "63pUWDGFPUB7fFHn9VVX5IDxjqdA/qVT1JGA363dLx7Xz1PRm02pivpqvKIUYlQZ3IE5/rEK+zO5Goe1/9NbCA=="
+                },
+                "linux-x64": {
+                    "file": "dffoo_server-0.1.1-linux-x64.zip",
+                    "size": 105788562,
+                    "sha256": "938df60cd58789a94672ff410e5de0232d3fb3de683edd0381c65c45aaccadcf",
+                    "signature": "+Q+vlEdE1Fyr4uYPXaMhHhhmLvEs5ghyAoH6eElMFPpveNRQbetTMJqvLhBGbqvtGbCV4SEwi/g+G5A7kYrkCw=="
+                },
+                "mac-arm64": {
+                    "file": "dffoo_server-0.1.1-mac-arm64.zip",
+                    "size": 101604800,
+                    "sha256": "b166a5ce8d0a0f9c2bbe0e00ea3f823c3913981b4fbb8e1767c801010ed4d431",
+                    "signature": "sE9eNOYhh4Cqaj+cxQ5q0VS2rFSfh4Ipt8/IsnNIyk59+M7CTyquEhfKKey6ZW/mRAB6NOqs0P/B+RBmOGxTCQ=="
+                }
+            }
+        },
         {
             "version": "0.1.0",
             "channel": "beta",
             "released": "2026-12-21",
             "desc": "- The beta begins. Every account gets a Beta Starter Package in its present box, once, the next time it reaches the home screen: 1,000,000 gems and gil, enhancement points, 500 Skip-Quest Tickets, Guard, Power, High Guard and Bloom Tokens, Power Stones, EX orbs, the Ultima weapon materials and Bloom Fragments. Accounts from the alpha get it too. An amount you could not hold all of is cut to what fits.\n- The alpha's Add Items page and the alpha test board are gone, with their settings on the admin panel.\n- A beta server always keeps a full log (the debug level), whatever its log setting says, so problem reports carry everything needed. Its folder of request traces is kept to the newest 1 GB.\n- Harvest Madness Pt. 1: Lich and the Kraken no longer stand on top of the party in any of its quests (#114).\n- Story chapters from Act 2 on (Act 2 Finale to the Final Chapter): a finished chapter stopped short of 100% complete on Normal and Hard, so its map never showed Complete. The quest lists on these maps now count once their battles are done. For a chapter finished before this update, open its map once (#115).\n- Reminiscence: Conflict EX: the music of the last two battles was the wrong way round.\n- Invaders from Distant Seas: with co-op off, the three [Co-op] quests had Begin greyed out. They now run solo as six-warrior quests, and the CHAOS mission \"with a party of 3 boosted allies and without using friend support\" can now be met in a six-warrior party with three of its allies boosted (#116).\n- Event token exchanges: the Skip-Quest Tickets they sold are Reset Stones now, at the same prices. Skip-Quest Tickets are sold in the Dissidia Points exchange instead, right after the Ally Costume Token, for 500 Dissidia Points.\n- Hallowed Depths [Co-op]: the two Deathgaze no longer stand inside each other (#118).\n- Crevasse: Grace Descending (NORMAL and HARD): the two Guardians of Pt. 5 no longer stand on the same spot, and HARD Pt. 6 has both Sanctuary Keepers in its last battle, as NORMAL does (#120).\n- Mission Quests: Spring Campaign and Crystal Room Support Campaign 2: their quests could only be cleared to COMPLETE, so the \"cleared to PERFECT\" missions could never be met. Clearing a quest with every mission met now gives PERFECT. A quest cleared before this update needs one more clear like that (#121).\n- World of Illusions Spiritus: from the 11th Spiritus Mission claimed in a field, each now pays 3 Draw Tickets, as the line under the mission list says. They kept paying Affinity Spirits and a Spiritus Key, and the ten keys before them already open every chest (#123).\n- Gear: fully enhancing an FR weapon (3 limit breaks and max level) now gives 2 Force Stones, as it did on live. Weapons maxed before this update do not get them (#122).\n- G Token Exchange (Special Title Draw): now sells 20 High Guard Tokens for 200 G tokens.\n- The admin panel now walks a new install through its setup: a Getting started list on Home ticks off each step (reading the guide, game files, Default patch, the game connecting, your account), and a new Guide page shows the user guide that comes with the build, with no internet needed.\n- The guide now explains making an account and choosing limited-time events, and names the game's menus in English and Japanese. The Event Select page's login says where in the game an account is made.\n- CREVASSE: its event description no longer promises a status badge, Ultima Nuggets and enhancement points, or a Hard mode, none of which it has. It now names Draw Tickets, Providence Cores and High Power Stones. Shows once the Default patches are updated.\n- Dare to Defy: the two Cray Claws no longer stand on the same spot (#127), and the Lunatic Sweepers no longer hide under the Disaster Machine (#128). The same fix for the Cray Claw Raid's crab pairs and the Disaster Machine battle in Dimensions' End: Transcendence.\n- World of Illusions Spiritus: six of the \"Form a party with ... allies\" missions (Spiritus: Shiva, Ifrit and Leviathan) checked the party against another colour, weapon or series than the one shown, so a party that fit them earned no points. They now count the goal the game shows (#130).\n- World of Illusions Spiritus: Shiva's CHAOS and LUFENIA quests paid each other's points, and Diabolos' CHAOS paid less than the other fields. Both now pay what the rest do.\n- Armour exchanges: a 70 CP armour or final tier piece can be bought once its base piece was maxed, even after selling it (#131).\n- Completing a LUFENIA+ quest now also completes its LUFENIA quest and pays what that quest still owed, as the game says. The same goes for the other quests the game links this way, such as Dare to Defy's (#129).\n- Some battles played no music, or kept the last battle's: Dimensions' End: Entropy Tier 20 and 36 other battle waves skipped the boss's run up to the party, which starts the music. The bosses run up again (#132).\n- \"The time on the device currently being used has been changed\" no longer comes up when the device was asleep or the connection was slow for a moment (seen on iPad).",
-            "builds": {
-                "win-x64": {
-                    "file": "dffoo_server-0.1.0-win-x64.zip",
-                    "size": 113276205,
-                    "sha256": "4a8a73e63d4763f43c6de73c6b6e3de9058c2b47119d832d0273d60a5df58b49",
-                    "signature": "UqmUBXUfm8Kc5WkB25syNSos2jEkRK1Hgx7ajJIQK1UChyAy6/np5B04L9WqWsvWlfKANtdZgAI6dKRxrlbtDA=="
-                },
-                "linux-x64": {
-                    "file": "dffoo_server-0.1.0-linux-x64.zip",
-                    "size": 105506644,
-                    "sha256": "0ef7447bce2301d05810a1ae65d545a61aeed777a11fbcd71928c59a154ef3d5",
-                    "signature": "ylzpzGlRviTAXIr/H0b5BlHuk+ozRNJdttDB/KYjV74sPqTINxSl0ygfciAJpj2KGr6W1mkuatIcHV/npxKzCQ=="
-                },
-                "mac-x64": {
-                    "file": "dffoo_server-0.1.0-mac-x64.zip",
-                    "size": 102559186,
-                    "sha256": "9d2db0facc272b9c2f66459e61263ed63a921175e0b6f723101399abf73c811e",
-                    "signature": "9EoVW1AjhblsLV66+fay0VD8BwKAGn2WRABdCjjZODSjSVQvx/6rhkyeRtHfuV0hI7UFAQ+SaGknkGcknnttBQ=="
-                },
-                "mac-arm64": {
-                    "file": "dffoo_server-0.1.0-mac-arm64.zip",
-                    "size": 97299915,
-                    "sha256": "acef3757a70909d65678971dba546072401e14bc73cd5fcff4a54e15b77e3ca1",
-                    "signature": "gMJaqSuS6WWuyGrdeJAsWpe5B6iDeRK27iBMBcgeX1YW6RLKf8kWqNMyhZ5fU637hkuk0ywhsaQZa3xPx1wnCQ=="
-                }
-            }
+            "builds": {}
         },
         {
             "version": "0.0.8",

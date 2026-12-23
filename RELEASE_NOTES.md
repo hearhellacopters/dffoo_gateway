@@ -4,7 +4,25 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.1.0 - 2026-12-21
+## 0.1.1 - 2026-12-23
+- Draws: a pull that needs more free gear slots than you have is now refused with a message, and nothing is spent. Before, the weapons that did not fit went to the present box but still showed in your bag until a restart, and enhancing one sent the game back to the title (#137).
+- Casting an Ultima weapon with a full bag now puts it in your bag, since Ultima weapons take no gear slot. It went to the present box before. One already waiting there can be received with a full bag.
+- Rewards that go to the present box because you are full were counted twice in the window: a Spiritus Mission paying 3 Draw Tickets showed 6. Only 3 were ever paid, and the window now says 3. The same is fixed for daily and panel missions, summon boards and selling gear (#135, #136).
+- Gem Shop: after buying Multi-Draw Tickets, the number held showed only what you just bought (10 or 1) until you used one or restarted. It now shows your real total. No tickets were lost (#138).
+- Abyss: the Hard Mode rewards of A New Episode, and the rewards of the Perfectum Sub floors, stayed at 0 however often their quests were cleared. They now count. For quests cleared before this update, open that floor's map once and the rewards can be received (#151).
+- Act 3 Ch. 5, 6, 10, the Finale and the Interlude, and 33 Lost Chapters and Intersecting Wills: a finished chapter stopped short of 100% on Normal, so it read Cleared and never Complete. Clearing its LUFENIA and SHINRYU quests on Hard now completes both. For a chapter finished before this update, open its map once (#153).
+- Story chapters from Act 2 on: some gates stayed shut for a player on Hard until the chapter was also opened on Normal, such as Act 3 Finale's gate asking for 11-15 Approaching Storm. Clearing what a gate asks for on either difficulty now opens it (#152).
+- Glittering City of Gold: the gate to the LUFENIA quests asked for one of the quests behind it, so it could never open. It now opens on PERFECT of the CHAOS (Red, Black, White) quest. If you already have that, open the map again (#150).
+- Illusory Lighthouse and Glittering City of Gold: the bosses fought in pairs no longer stand inside each other or on top of the party (#141, #142, #143, #144, #145, #146, #149).
+- Glittering City of Gold: Black Gates and White Gates had one of their two bosses a battle early. Both bosses are now fought together in the last battle (#147, #148).
+- The same mistake is fixed in four quests of Crimson Arms: Pitch, Transcendence Tier 13's Reckoning and New Year Mission Quest II: their enemies now come in the right battles.
+- Rubicante: the passive from the 2nd limit break of his EX weapon was blank and did nothing. It is now Inferno Buff Longer: Inferno gives Face me at full strength! and Rubicante, Autarch of Flame for 3 turns, and for 6 turns with the passive. With the weapon at 2 limit breaks or more, nothing changes in battle.
+- Light of Hope: nothing gave this token, so the Light of Hope Exchange could not be used. A new mission, clearing 11-40 All Will Become Nothing in Act 3 Finale, Pt. 2 on Normal, now gives one. If you already cleared it, clear any quest in the Act 3 Finale once and the mission can be received (#155).
+- Act 3 Finale, Pt. 2: the two missions for 11-40 All Will Become Nothing SHINRYU were met by the CHAOS quest. They now ask for the SHINRYU quest. Rewards already received are kept.
+
+<details markdown="1">
+<summary>0.1.0 - 2026-12-21</summary>
+
 - The beta begins. Every account gets a Beta Starter Package in its present box, once, the next time it reaches the home screen: 1,000,000 gems and gil, enhancement points, 500 Skip-Quest Tickets, Guard, Power, High Guard and Bloom Tokens, Power Stones, EX orbs, the Ultima weapon materials and Bloom Fragments. Accounts from the alpha get it too. An amount you could not hold all of is cut to what fits.
 - The alpha's Add Items page and the alpha test board are gone, with their settings on the admin panel.
 - A beta server always keeps a full log (the debug level), whatever its log setting says, so problem reports carry everything needed. Its folder of request traces is kept to the newest 1 GB.
@@ -29,6 +47,8 @@ the admin panel's Server page. Report issues to:
 - Completing a LUFENIA+ quest now also completes its LUFENIA quest and pays what that quest still owed, as the game says. The same goes for the other quests the game links this way, such as Dare to Defy's (#129).
 - Some battles played no music, or kept the last battle's: Dimensions' End: Entropy Tier 20 and 36 other battle waves skipped the boss's run up to the party, which starts the music. The bosses run up again (#132).
 - "The time on the device currently being used has been changed" no longer comes up when the device was asleep or the connection was slow for a moment (seen on iPad).
+
+</details>
 
 <details markdown="1">
 <summary>0.0.8 - 2026-12-19</summary>
