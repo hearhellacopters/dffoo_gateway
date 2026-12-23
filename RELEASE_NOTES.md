@@ -19,6 +19,7 @@ the admin panel's Server page. Report issues to:
 - Rubicante: the passive from the 2nd limit break of his EX weapon was blank and did nothing. It is now Inferno Buff Longer: Inferno gives Face me at full strength! and Rubicante, Autarch of Flame for 3 turns, and for 6 turns with the passive. With the weapon at 2 limit breaks or more, nothing changes in battle.
 - Light of Hope: nothing gave this token, so the Light of Hope Exchange could not be used. A new mission, clearing 11-40 All Will Become Nothing in Act 3 Finale, Pt. 2 on Normal, now gives one. If you already cleared it, clear any quest in the Act 3 Finale once and the mission can be received (#155).
 - Act 3 Finale, Pt. 2: the two missions for 11-40 All Will Become Nothing SHINRYU were met by the CHAOS quest. They now ask for the SHINRYU quest. Rewards already received are kept.
+- Admin panel, Patches page: leaving the page during an install and coming back put the loading bar in a wide box above the list, without saying which patch it was. The bar now stays in its patch's own box, also after a reload and in a second tab.
 
 <details markdown="1">
 <summary>0.1.0 - 2026-12-21</summary>
