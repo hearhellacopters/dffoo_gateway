@@ -23,6 +23,8 @@ For getting the game client running again on Android, simply download the apk ve
 
 ![android](./imgs/android.png "Android URL entry")
 
+**Picture cut off at the bottom?** This happened on very wide phones like the Galaxy Z Flip6. Download the newest apk from [here](https://github.com/hearhellacopters/dfoc) and install it over the one you have, without deleting the game first. Update 8 files from before December 24, 2026 don't have the fix, and the game won't ask you to update for this one. Black bars at the sides are normal on these phones.
+
 # For Android Emulators
 
 **Difficulty**: Easy
