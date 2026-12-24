@@ -7,6 +7,8 @@ Table of contense:
 - [Android Emulators](#for-android-emulators)
 - [iOS Devices](#for-ios-devices)
   - [Sideload Options](#recommended-sideload-options)
+  - [First Launch](#first-launch-on-ios)
+  - [If the Game Won't Open](#if-the-game-wont-open-on-ios)
 - [Mac Machines](#for-mac-machines)
 - [Linux Machines](#for-linux-machines)
 
@@ -82,7 +84,7 @@ The easiest way is if you have a jailbroken device. You can simply download the 
 
 ## Recommended Sideload Options
 
-For non-Jailbroken devices:
+For non-Jailbroken devices. Whichever one you use, do the [First Launch](#first-launch-on-ios) steps after installing or the game won't open (TrollStore doesn't need them).
 
 ### [Sideloadly](https://sideloadly.io/)
 
@@ -91,6 +93,8 @@ For non-Jailbroken devices:
 ![sideloadly](./imgs/sideloadly.png "Sideloadly for iOS and Mac")
 
 Check out [Sideloadly](https://sideloadly.io/) for a non-jailbroken method of installation. You can use this program to not only sideload apps to your non-jailbroken iOS device but also your Mac. It requires a server running on your machine that you sideloaded from to have access to refreshing the install of the app or it will expire after 7 days.
+
+Leave the install mode on `Apple ID Sideload` (the default), and don't add any tweaks. After it installs, do the [First Launch](#first-launch-on-ios) steps.
 
 __Note:__ All sideload apps have a 7 day window of operation for free Apple Developer accounts. You will need to re-new the app on the device between those 7 days for it to continue to work. Free developer accounts only allow 3 apps installed at a time (per account __NOT__ device). So make sure you choose what apps you want very carefully as you can't revoke any, you'll have to wait for time to expire before you can add another.
 
@@ -101,6 +105,8 @@ __Note:__ All sideload apps have a 7 day window of operation for free Apple Deve
 ![altstore](./imgs/altstore.png "AltStore for iOS")
 
 [AltStore](https://altstore.io/) works just like [Sideloadly](#sideloadly) on non-jailbroken devices but it's an app that installs directly to your device. It allows you to install other apps directly from within the device without using a PC or Mac machine there after. But it uses the same tech as Sideloadly so you will also need a server running on your machine that you sideloaded on as well a free app slot for testing. You can add the repo as a source to download the game clients directly via `https://raw.githubusercontent.com/hearhellacopters/dffoo_gateway/refs/heads/main/AltSource.json`
+
+AltStore needs iOS 17.4 or later. Use the latest version of both AltStore and AltServer, as older ones can fail to sign in to your Apple ID. If you see `The app is in an invalid format`, refresh the source and install again. If you saved the ipa before December 24, 2026, delete it and download it again.
 
 __Note:__ All sideload apps have a 7 day window of operation for free Apple Developer accounts. You will need to re-new the app on the device between those 7 days for it to continue to work. Free developer accounts only allow 3 apps installed at a time (per account __NOT__ device). __And AltStore will take up one.__ So make sure you choose what apps you want very carefully as you can't revoke any, you'll have to wait for time to expire before you can add another. __If you have AltStore and the GL and JP verisons, that's all 3 slots!__
 
@@ -121,6 +127,27 @@ __Note:__ All sideload apps have a 7 day window of operation for free Apple Deve
 ![trollstore](./imgs/trollstore.png "Trollstore for iOS")
 
 If you have an iOS device with with an OS between iOS 14 and iOS 17 [TrollStore](https://ios.cfw.guide/installing-trollstore/) should be able to work. Unlike [Sideloadly](#sideloadly) and [AltStore] (#altstore), it will allows apps to be perma-signed to the device without the need for refreshing once a week.
+
+## First Launch on iOS
+
+iOS blocks sideloaded apps until you allow them. After installing with Sideloadly, AltStore or SideStore, do this once on the device:
+
+1. **Trust the app.** Make sure the device is online, then go to `Settings` > `General` > `VPN & Device Management`. Tap the Apple ID email you installed with, then tap `Trust`.
+2. **Turn on Developer Mode** (iOS 16 and later). Go to `Settings` > `Privacy & Security`, scroll down to `Developer Mode` and turn it on. The device restarts, then asks you to confirm. If `Developer Mode` isn't listed, install the game first and look again.
+3. **Open the game.** If it asks to find devices on your local network, tap `Allow`. It needs this to reach a server on your home network.
+4. **Enter your server's address.** Tap the `Gear` icon and select `Server URL`, as described in [iOS Devices](#for-ios-devices).
+
+## If the Game Won't Open on iOS
+
+| What you see | What to do |
+| --- | --- |
+| `Untrusted Developer` | Trust the app (step 1 above). |
+| `Developer Mode Required` | Turn on Developer Mode (step 2 above). |
+| It worked before, then stopped after about 7 days | The install expired. Install it again with the same Apple ID, without deleting the game first. |
+| It opens, then closes right away | Delete the game, download the newest ipa from [here](https://github.com/hearhellacopters/dfoc) and install it again. |
+| It opens but can't connect | Check the `Server URL`, that the server is running, and that the game is turned on in `Settings` > `Privacy & Security` > `Local Network`. |
+
+Still stuck? [Report it](https://github.com/hearhellacopters/dffoo_issues/issues) with your device, iOS version, how you installed it and exactly what you see. If the game opens and then closes, add the crash log too: `Settings` > `Privacy & Security` > `Analytics & Improvements` > `Analytics Data`, the newest entry starting with `OperaOmnia`.
 
 # For Mac Machines
 
