@@ -4,7 +4,22 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.1.1 - 2026-12-23
+## 0.1.2 - 2026-12-24
+- The Base Guardians: Music in the Intermediate quest had its tracks reversed. 
+- Hard mode: stairs you have used no longer keep glowing as new, and the Floors list now works on hard maps. Stairs you already used on hard need to be walked once more (#163).
+- Act 3 Finale: Part 2 can now be Completed when you play it on hard. Its four Crucible battles count once cleared, with or without PERFECT. If yours is stuck, use any stairs or clear any quest in the chapter to refresh it (#163).
+- Trick or Treat 2: its Token Exchange refused every purchase with "Shop not Found". You can buy from it now (#164).
+- Invaders from Distant Seas, Intermediate and COSMOS: Battle on the Big Bridge now plays only when Gilgamesh appears in wave 2. With the Killer Bees, wave 1's music carries on (#168).
+- Token exchanges of 30 events: the High Blue Crystal took your tokens and gave nothing. It now gives 3, like the other colors.
+- Encountering the Dark Dragon: the crystal shards, crystals and clusters in its Token Exchange were free. They now cost 20 silver or 4 gold tokens, like in similar events.
+- Token exchanges: a few crystals cost far more, or less, than the other colors in the same shop. They now match (Clanging All the Way, Intercession of the Wicked, Deciduous Encounter and three more). Challenge from Old Foes now sells the Red Crystal x 10 for gold tokens instead of Red Shards.
+- Power & Magic's Chasm [Co-op] on JP: its three Token Exchanges were missing, so its tokens could not be spent. They are open now.
+- G Token Exchange on JP: it was named "Sphere Refinery" (スフィア精錬). It now reads ガチャメダル交換.
+- Ally Costume Token Exchange: it now uses the live game's setting for sorting costumes.
+
+<details markdown="1">
+<summary>0.1.1 - 2026-12-23</summary>
+
 - Draws: a pull that needs more free gear slots than you have is now refused with a message, and nothing is spent. Before, the weapons that did not fit went to the present box but still showed in your bag until a restart, and enhancing one sent the game back to the title (#137).
 - Casting an Ultima weapon with a full bag now puts it in your bag, since Ultima weapons take no gear slot. It went to the present box before. One already waiting there can be received with a full bag.
 - Rewards that go to the present box because you are full were counted twice in the window: a Spiritus Mission paying 3 Draw Tickets showed 6. Only 3 were ever paid, and the window now says 3. The same is fixed for daily and panel missions, summon boards and selling gear (#135, #136).
@@ -20,6 +35,8 @@ the admin panel's Server page. Report issues to:
 - Light of Hope: nothing gave this token, so the Light of Hope Exchange could not be used. A new mission, clearing 11-40 All Will Become Nothing in Act 3 Finale, Pt. 2 on Normal, now gives one. If you already cleared it, clear any quest in the Act 3 Finale once and the mission can be received (#155).
 - Act 3 Finale, Pt. 2: the two missions for 11-40 All Will Become Nothing SHINRYU were met by the CHAOS quest. They now ask for the SHINRYU quest. Rewards already received are kept.
 - Admin panel, Patches page: leaving the page during an install and coming back put the loading bar in a wide box above the list, without saying which patch it was. The bar now stays in its patch's own box, also after a reload and in a second tab.
+
+</details>
 
 <details markdown="1">
 <summary>0.1.0 - 2026-12-21</summary>

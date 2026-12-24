@@ -21,17 +21,17 @@
             "game_version": "JP",
             "os": "Android",
             "client_version": "1.82.0",
-            "app_code": "hellacopters-jp-android-chain-7",
-            "label": "JP 1.82.0 Android client, update 7",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Removed the Records button from the Options list (it only opened Google Play Games)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Loading screens: every picture can show from the start, with two new ones of Garland and the Warrior of Light\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- Loading screens: a picture that fails to load no longer stays on every loading screen until a restart (#161)\n- Crystal Quests no longer show a Skip Ticket option that could never be used (#156)",
+            "app_code": "hellacopters-jp-android-chain-8",
+            "label": "JP 1.82.0 Android client, update 8",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed usage tracking\n- Removed the Records button from the Options list (it only opened Google Play Games)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, KO swaps bring in your back row, and a leaving player's characters become yours\n- Single Challenge rewards popup shows the right points on 32-bit phones\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Loading screens: every picture can show from the start, with two new ones of Garland and the Warrior of Light\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- Loading screens: a picture that fails to load no longer stays on every loading screen until a restart (#161)\n- Crystal Quests no longer show a Skip Ticket option that could never be used (#156)\n- Phoenix Pinion always revives a KO'd ally, also one petrified or charmed by the same hit, and a KO'd ally no longer takes turns at 0 HP (#126)\n- Mission panels: the rewards window opens right after a claim, without the short freeze (#167)",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_google_jp.apk",
-                "mega": "https://mega.nz/file/tj5QxZhD#5crUZgGv5sBgESQDWkHaOa2EzD1R38nGnDCvhK-shwI"
+                "mega": "https://mega.nz/file/Q6g3UIqC#R8RRGgueYaCfEvfWGznydGqqKJqjJgrgsjOX-XiLMj0"
             },
             "size": 73607843,
-            "sha256": "9543fac97969506d53ee463e079b0e13fd2410775a888cf5411164b9773dbeff",
+            "sha256": "924ca795b3e981bb179f1a1a70270a4792f07a710a2b8e0ef23ecb3bac7dfc6b",
             "signed": true,
-            "added": "2026-12-23"
+            "added": "2026-12-24"
         },
         {
             "game_version": "GL",
