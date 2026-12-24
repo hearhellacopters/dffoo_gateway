@@ -37,18 +37,18 @@
             "game_version": "GL",
             "os": "iOS",
             "client_version": "1.35.1",
-            "app_code": "hellacopters-gl-ios-chain-6",
-            "label": "GL 1.35.1 iOS client, update 6",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Removed the Records button from the Options list (it only opened Game Center)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens: every picture can show from the start, with JP's four extra ones and two new ones of Garland and the Warrior of Light\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- The text box shows while you type with any keyboard, including the floating and hardware ones on iPad\n- Loading screens: a picture that fails to load no longer stays on every loading screen until a restart (#161)\n- Crystal Quests no longer show a Skip Ticket option that could never be used (#156)",
+            "app_code": "hellacopters-gl-ios-chain-7",
+            "label": "GL 1.35.1 iOS client, update 7",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Removed the Records button from the Options list (it only opened Game Center)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"None\" is first in the support list\n\nAdditions:\n- Added Memorial Battles button to the quest screen\n- Added missing characters and events from JP\n- Fixed Crevasse rules\n- Abyss β floors show and record their missions\n- Loading screens: every picture can show from the start, with JP's four extra ones and two new ones of Garland and the Warrior of Light\n- Fixed a crash on the Party Used screen at the end of a quest\n- Things that never end no longer show a \"days left\" countdown\n- Radiant Artifact Tokens (Artifact Passives) opens its World of Illusions event (#52)\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- The text box shows while you type with any keyboard, including the floating and hardware ones on iPad\n- Loading screens: a picture that fails to load no longer stays on every loading screen until a restart (#161)\n- Crystal Quests no longer show a Skip Ticket option that could never be used (#156)\n- Phoenix Pinion always revives a KO'd ally, also one petrified or charmed by the same hit, and a KO'd ally no longer takes turns at 0 HP (#126)\n- Mission panels: the rewards window opens right after a claim, without the short freeze (#167)",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_gl.ipa",
-                "mega": "https://mega.nz/file/NnxRBK6I#H7uGJDR1iRIOde3AREzrDyiLNfaozPeBo9h4psnBsC0",
-                "google": "https://drive.google.com/uc?export=download&id=1ufKl-hkWtJffUB9b8CisaAmEcepPfAAq"
+                "mega": "https://mega.nz/file/M3wlyJ6a#XFCuzowpKgspzLQwY0MqTy0vPTOz60bxhI8agpOymyk",
+                "google": "https://drive.google.com/uc?export=download&id=1MAXynW7wwTNUKCbkfyZD2YfnC5bugaOp"
             },
-            "size": 71324085,
-            "sha256": "76a1086ab72b416327b18d979903b892bca8d88de2a0411dae446d3e85a413fd",
+            "size": 71324184,
+            "sha256": "16eb206386e474f29dacf646851d61209af9e4352dee65d19fc57cead47ff074",
             "signed": true,
-            "added": "2026-12-23"
+            "added": "2026-12-24"
         },
         {
             "game_version": "JP",
