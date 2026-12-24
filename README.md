@@ -11,6 +11,7 @@ Table of contense:
   - [If the Game Won't Open](#if-the-game-wont-open-on-ios)
 - [Mac Machines](#for-mac-machines)
 - [Linux Machines](#for-linux-machines)
+- [Playing Away From Home (Tailscale)](#playing-away-from-home-tailscale)
 
 The project status page can be found [here](https://hearhellacopters.github.io/dffoo_gateway/notice/status.html) and credits [here](https://hearhellacopters.github.io/dffoo_gateway/notice/credits.html).
 
@@ -160,3 +161,21 @@ Follow the direction for [iOS Devices](#for-ios-devices), then use [Sideloadly](
 **Difficulty**: Easy
 
 Check out [Waydroid](https://waydro.id/) and in the [Android Emulators](#waydroid) section. Linux having the same processor instructions as Android (Arm64) allows for an easy transition layer. Waydroid is the best option for a smooth experience.
+
+# Playing Away From Home (Tailscale)
+
+**Difficulty**: Easy
+
+The game normally needs your device and the computer running the offline server on the same network. [Tailscale](https://tailscale.com/) is a free app that links your own devices privately, so you can play from anywhere. This is optional.
+
+1. Install [Tailscale](https://tailscale.com/download) on the server computer and on your device, and sign in to the same account on both.
+2. In Tailscale, find the server computer's address. It starts with `100.`
+3. In the game, tap the `Gear` icon, select `Server URL` and enter that address with the port, such as `http://100.101.102.103:8000/` (ending in a slash).
+
+The same address works at home too, as long as Tailscale is on in both places.
+
+- The server may now show the `100.` address when it starts. To choose which one it shows, set `IP_ADDRESS` in the server's settings. For co-op away from home, set it to the `100.` address.
+- Phones and tablets can only run one VPN at a time, so turn any other VPN off. [SideStore](#sidestore) uses one too: switch to it to refresh your apps, then switch back.
+- If the game stops connecting after some months, sign in to Tailscale again. You can turn off key expiry for the server computer on Tailscale's website.
+- To let a friend play on your server, share that one computer with them from Tailscale's website.
+- __Do not__ open the server's port on your router or use Tailscale's Funnel. Both put your server on the public internet.
