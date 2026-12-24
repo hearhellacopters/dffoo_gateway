@@ -54,18 +54,18 @@
             "game_version": "JP",
             "os": "iOS",
             "client_version": "1.82.0",
-            "app_code": "hellacopters-jp-ios-chain-6",
-            "label": "JP 1.82.0 iOS client, update 6",
-            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Removed the Records button from the Options list (it only opened Game Center)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Loading screens: every picture can show from the start, with two new ones of Garland and the Warrior of Light\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- The text box shows while you type with any keyboard, including the floating and hardware ones on iPad\n- Loading screens: a picture that fails to load no longer stays on every loading screen until a restart (#161)\n- Crystal Quests no longer show a Skip Ticket option that could never be used (#156)",
+            "app_code": "hellacopters-jp-ios-chain-7",
+            "label": "JP 1.82.0 iOS client, update 7",
+            "desc": "Quality of Life:\n- Removed Google Play / Game Center sign-in\n- Removed the app tracking prompt\n- Removed the Records button from the Options list (it only opened Game Center)\n- Server URL input in the Settings menu\n- Missions that pay several rewards show all of them\n- \"No Member\" is first in the support list\n\nAdditions:\n- Option to hide damage numbers in the Settings menu\n- Added Abyss / World of Illusions button to the quest screen\n- Added most GL-only events\n- Six-warrior co-op (Invaders from Distant Seas): two characters per player, CHANGE swaps your own pair, and each character's call shows in the room\n- Fixed a rare crash when a summon icon loads (party, summon and co-op lobby screens)\n- Things that never end no longer show a \"days left\" countdown\n- Fixed a crash on the character screen after equipping\n- Weapon Passives: exchange buttons for LD and FR weapons and the new ★4 weapon gem exchange, and your LD and FR Power Token counts\n- Fewer \"An unexpected error has occurred\" returns to the title after long play: more memory for 3D screens like the Enhancement Boards\n- Loading screens: every picture can show from the start, with two new ones of Garland and the Warrior of Light\n- Fixed a freeze or crash when party select is closed and opened again quickly (#125)\n- The text box shows while you type with any keyboard, including the floating and hardware ones on iPad\n- Loading screens: a picture that fails to load no longer stays on every loading screen until a restart (#161)\n- Crystal Quests no longer show a Skip Ticket option that could never be used (#156)\n- Phoenix Pinion always revives a KO'd ally, also one petrified or charmed by the same hit, and a KO'd ally no longer takes turns at 0 HP (#126)\n- Mission panels: the rewards window opens right after a claim, without the short freeze (#167)",
             "urls": {
                 "github": "https://raw.githubusercontent.com/hearhellacopters/dfoc/refs/heads/main/dfoc_apple_jp.ipa",
-                "mega": "https://mega.nz/file/8yxBDLoQ#vPOXGsJc3ZDmVGFNEJE1Vq21uu1pmvnCToD8zsmTteU",
-                "google": "https://drive.google.com/uc?export=download&id=15JdsBS-UGsj5ZPQTOoUYk5q1Oie933J6"
+                "mega": "https://mega.nz/file/h34HzTaB#oDy8fpdBBkFGTZANP4QEeEVgCc6FQrAX5alRFGMOX78",
+                "google": "https://drive.google.com/uc?export=download&id=1M6bQaEFNwiZzmut3_mUrRrAclOH6GQ1F"
             },
-            "size": 66113155,
-            "sha256": "9ec7a234601f8a65d40110598257bde1c776cf314c1cfc94f8132ceefad29c62",
+            "size": 66113329,
+            "sha256": "4d3a78fd1e2f3fec9c938f3d5359b43e385104eb0cd5574a9dca35494b2a7e02",
             "signed": true,
-            "added": "2026-12-23"
+            "added": "2026-12-24"
         }
     ]
 }
