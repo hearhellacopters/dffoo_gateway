@@ -4,7 +4,45 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.1.2 - 2026-12-24
+## 0.1.3 - 2026-12-25
+- Problem reports now include the details of your last requests: what the game asked and what the server answered. This is what most often settles a report. It shows the picked player's game data, with the session key and network addresses taken out. You can leave it out with "Request details" on the report page.
+- Beta invite key: on a slow internet connection the key was refused with "fetch failed", and the lists and downloads could fail the same way. The server now waits longer for a connection, and says why when it cannot make one.
+- An antivirus that scans secure connections no longer blocks the invite key, the lists and the downloads.
+- When parental controls or a network filter block the invite key or a download, the message now says so and names what blocked it.
+- Google Drive downloads: when Drive's download limit is reached, the server says so and goes straight to Mega. Before, it said "Unable to obtain token" and tried 5 times for every file.
+- When Google Drive sends a page instead of a file, the log now shows what the page says and what the server looked for in it.
+- A Google Drive download no longer hangs forever when the connection drops. It is tried again.
+- The terminal no longer warns "Closing file descriptor on garbage collection" when a browser leaves a page before it loads.
+- Quests now keep your best score and fewest turns. Before, they showed the numbers of your last run. A quest you already played shows its best score again after your next run of it (#173).
+- An event's Rewards page now counts what you bought in its Token Exchange. It always showed 0. Items with no purchase limit are not part of the count (#176).
+- The quest list in Ultima Missions only takes you into a quest you have reached. It let you into World of Illusions: Spiritus and other quests before they were unlocked (#179)
+- Power & Magic's Chasm 4: Power's Chasm and Magic's Chasm showed each other's banner (#182)
+- The daily mission "Clear a quest" and the mission "Clear a quest in Hard Mode" now need a battle. Watching a cutscene or opening a chest cleared them (#172)
+- The "!" on the menu no longer lights up for panel missions you cannot see yet, such as during the tutorial. They still count, and you can collect them when their panel opens (#169).
+- The "!" on Ultima Missions could stay on for good after a device was moved from a newer player to an older one. A player who has not opened Ultima Missions yet no longer leaves that mark behind. If you have it, collect any mission reward once to clear it (#178).
+- Story chapters: a chapter finished on Hard could stay Cleared instead of Completed, because its quest lists were left open on Normal. They now close on both. For a chapter finished before this update, open its map once (#170).
+- 11-40 All Will Become Nothing now reads Completed on Normal when you clear it on Hard, or clear its LUFENIA quest with every mission met. If yours still reads Cleared, do one of those once more (#170).
+- The last battle of 11-40 (GL): the lines Warrior of Light and Onion Knight say in their joint attack are back. They showed as 0 (#170).
+- Irvine's BURST+ description was still in Japanese and showed as boxes (GL). It is in English now, with every other character ability that had Japanese text left: moves of Ace, Alisaie, Beatrix, Fang, Noel, Squall, Xezat and Zell among them, moves that take another one's place in battle, and the names of some enemy moves and battle messages (#180).
+- Some follow-up attacks showed a developer's note as their name (GL). They show the move's name now.
+- Magic's Chasm, Power's Chasm and every event that ends on a boss opened by PERFECT quests: the event could miss its Complete tag with everything done, unless the boss was beaten with all its missions in one run. Beating the boss is enough now. The quests before it still need PERFECT. For an event you already finished, open it once and go back to the list (#177).
+- Resetting a PERFECT no longer lowers an event's progress or takes its Complete tag off, as in the live game. For quests you already reset, open the event once.
+- Dimensions' End: Entropy opened after a single PERFECT tier of Order. It now asks for all of Order's quests to be PERFECT at the same time, as its text says. If it is already open for you, it stays open.
+- The guide now has a section on playing away from home with Tailscale.
+- Report a Problem page on iPhone and iPad: the lists (player, where in the game, kind of problem, field, server log) did not open in the game. The page now shows its own list when one is tapped.
+- Single Challenge events: when a clear or a skip reached a point goal, the Obtained Rewards window came up empty, though the rewards were given. It lists them now, and a claimed point mission stays on the event's mission list, as in the live game (#171).
+- Raid Missions: the Individual and Everyone tabs were swapped. Damage missions are now under Individual, and "Help everyone defeat" missions under Everyone. What you did and collected stays as it was (#175).
+- Five raids had no damage missions: The Emperor, Safer Sephiroth, Tattered Ghost, Guard Scorpion and Charge Bison. Each has 25 now. They count from your next run (#175).
+- Hard Lost Chapters: the Behemoth had 900,000 HP in A Lion's Heart Pt. 8, The Power of Acceptance Pt. 10 and Legendary Guardian Pt. 3. It has 110,000 now, in line with the quests around them.
+- The damage missions of the CPU, Marilith Tempest and Optimus raids named the wrong boss. In Japanese, so did those of the CPU, Sanctuary Keeper and Kaiser Behemoth raids.
+- G Token Exchange: 10 Burst Power Tokens cost 100 G Tokens now, down from 400. A BT weapon takes 50 of them, so 500 G Tokens.
+- Three score missions asked for the wrong score: Reminiscence: Escalate EX (now 130,000), Reminiscence: Advent EX (now 185,000) and Power & Magic's Chasm Theta: Rising (now 175,000), as their texts say. If your best score is already high enough, clear or skip any quest of the event once (#187).
+- "Complete Act 2, Ch. 7 in Hard Mode" cleared when you completed the chapter on Normal. It needs Hard now. If you already have it, you keep it.
+- 3 Headed Storm: a gold token mission said 11000 tokens, but needs 660.
+
+<details markdown="1">
+<summary>0.1.2 - 2026-12-24</summary>
+
 - The Base Guardians: Music in the Intermediate quest had its tracks reversed. 
 - Hard mode: stairs you have used no longer keep glowing as new, and the Floors list now works on hard maps. Stairs you already used on hard need to be walked once more (#163).
 - Act 3 Finale: Part 2 can now be Completed when you play it on hard. Its four Crucible battles count once cleared, with or without PERFECT. If yours is stuck, use any stairs or clear any quest in the chapter to refresh it (#163).
@@ -16,6 +54,8 @@ the admin panel's Server page. Report issues to:
 - Power & Magic's Chasm [Co-op] on JP: its three Token Exchanges were missing, so its tokens could not be spent. They are open now.
 - G Token Exchange on JP: it was named "Sphere Refinery" (スフィア精錬). It now reads ガチャメダル交換.
 - Ally Costume Token Exchange: it now uses the live game's setting for sorting costumes.
+
+</details>
 
 <details markdown="1">
 <summary>0.1.1 - 2026-12-23</summary>
