@@ -4,7 +4,38 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.1.3 - 2026-12-25
+## 0.1.4 - 2026-12-27
+- Soaring Phoenix: the Intermediate and Expert quests had each other's token drops. Expert now gives more gold and silver tokens than Intermediate (#188).
+- Artifact Tokens in co-op raids: Charging Power: 128% (Expert, EX and COSMOS) and Devourer of Light EX now give the same amounts as similar raids. COSMOS of Charging Power gave no silver tokens at all.
+- Seven more events gave too many Artifact Tokens. A bonus drop came every run instead of half the time (Despair Gathering from Afar, Ruler of Antiquity, Meet Me in Pandaemonium COSMOS, New Year's Incursion, Gigas Mania! and one Power & Magic's Deepest Chasm), or the amount was too high (Tornado, Tornado and Meet Me in Pandaemonium CHAOS).
+- Queen of Charm: Catalyst: its last quest, Magic's Deepest Chasm, gave only 1 of each token. It now gives a proper amount of gold and silver tokens, and Higher Artifact Orbs.
+- Centaurion's Reign – Tyrant Raid: Tyrant and its blade stood in the wrong places in every quest. They now stand as the Liquid Warrior and its sword do. One of the Mission Quests with Tyrant is fixed too.
+- Enemies stood inside each other in Power & Magic's Chasm Theta: Rising: the two Heretic Sandworms (#198) and the two Heretic Skull Dragons (#200). They now stand apart. The same is fixed in Soaring Flames, Supplication for Catastrophe HARD, Recurring World HARD and Mission Quests 1.
+- Heartless Gaze: Catalyst and Rising: the two Heretic Defender Z stood too close together. They now stand as they do in Heartless Gaze: Pitch (#212, #214).
+- Heartless Gaze: Pitch: the two Heretic Abaddon in Power's Chasm stood inside each other (#216). They now stand apart. The same is fixed for large enemies in Cloudy with a Chance of Squall, Recurring World HARD, execute.neutralize_opposition HARD and Crimson Arms: Pitch.
+- Return of the Queen: an enemy stood on top of your party, in every quest. All three now stand in front of it.
+- The Abandoned Laboratory HARD: its enemies were split into the wrong waves, so a Count Steam fought beside the two Ancient Rulers. The waves now match Normal and Very Hard (#204).
+- On GL, the four "Rivalry Between Light and Dark" raids said "no longer available" while locked. They now say which Act 3 Finale quest unlocks them (#189).
+- On JP, the Act 4 Final Chapter could go missing from the Talk Theater with some events switched on. Fixed.
+- Armor exchanges: an armor that needs the tier before it could be bought after buying one copy of that tier. It now opens only once that armor is maxed and its passive learned, as the requirement says, and stays open if you sell it afterwards (#192, #211).
+- Galuf's Crystal Helm+ showed its passive and sphere slot as locked after being maxed, if his Diamond Mail was maxed before it. Both now unlock. If your helm is already maxed, it is put right when the server starts (#197).
+- One weapon or armour a player owned could not be enhanced from a character's Weapon Passives or Armor Passives page: the game said they did not have it (#208).
+- When a player's save file was read only, or open in another program such as an antivirus or a backup, the game carried on but that part of the save was lost at the next login. G Tokens could be spent and the Dissidia Points they paid for disappear. The server now saves it anyway. If it really cannot, the game says so and nothing is taken (#213).
+- After "Delete User Data", a new player was shown the last player's crystals, crystal sparkles and enhancement points. With those, a character's crystal strength seemed to go up for free, but it was never saved. A new player now starts with the right numbers (#219, #195).
+- Account page: switching to another player on a device that was already played on, without resetting it first, made that player's map look fully open. The page now stops and shows the reset steps before it switches (#205).
+- Account page: after "Link to Account", the page still said the player was not on your account. It now shows it on the list.
+- When crystal strength, a Force level or a summon board space cannot be paid for, the game now says why. Before, it showed the upgrade as done, and it was gone after a restart.
+- Hard mode of the Lost Chapters, Intersecting Wills and Act 3 chapters with a LUFENIA list could stay just short of 100% with everything done, so they never read Complete and "Complete the Lost Chapter in Hard Mode" could not be met. Fixed. For one you already finished, open its map once (#194, #202).
+- The "Complete" mission of 19 other Lost Chapters and Intersecting Wills could never be met. Fixed the same way.
+- Guy's Lost Chapter: the Pt. 14 LUFENIA and LUFENIA+ missions in Hard Mode looked at the wrong battle, so most of them could not be met. The Act 3 Interlude mission "Complete 12-16 SHINRYU" was met by LUFENIA instead. Both fixed.
+- The "Clear" mission of a chapter or event counted its cutscenes and chests too, so Ch. 3 read 32/33 on Normal and 21/33 on Hard with the same battles done. It now counts battles, as its goal does. One that reads too high is put right the next time you clear a quest there (#210).
+- Token Exchange (Forgotten City): each High Shard purchase now gives 10 shards instead of 1.
+- Removing a device's assets and installing them again also threw away the installed patch's files, so the game showed wrong weapons and blank names. The patch's files now stay. If yours are already gone, the server's log says so at start: uninstall the patch on the Patches page and install it again.
+- Report a Problem on iPhone and iPad: the screenshot button did nothing inside the game. A button there now opens the report in your browser, where screenshots work, and what you already typed comes along. On Android what you typed comes along too (#199).
+
+<details markdown="1">
+<summary>0.1.3 - 2026-12-25</summary>
+
 - Problem reports now include the details of your last requests: what the game asked and what the server answered. This is what most often settles a report. It shows the picked player's game data, with the session key and network addresses taken out. You can leave it out with "Request details" on the report page.
 - Beta invite key: on a slow internet connection the key was refused with "fetch failed", and the lists and downloads could fail the same way. The server now waits longer for a connection, and says why when it cannot make one.
 - An antivirus that scans secure connections no longer blocks the invite key, the lists and the downloads.
@@ -39,6 +70,8 @@ the admin panel's Server page. Report issues to:
 - Three score missions asked for the wrong score: Reminiscence: Escalate EX (now 130,000), Reminiscence: Advent EX (now 185,000) and Power & Magic's Chasm Theta: Rising (now 175,000), as their texts say. If your best score is already high enough, clear or skip any quest of the event once (#187).
 - "Complete Act 2, Ch. 7 in Hard Mode" cleared when you completed the chapter on Normal. It needs Hard now. If you already have it, you keep it.
 - 3 Headed Storm: a gold token mission said 11000 tokens, but needs 660.
+
+</details>
 
 <details markdown="1">
 <summary>0.1.2 - 2026-12-24</summary>
