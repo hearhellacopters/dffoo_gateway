@@ -4,7 +4,29 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.1.4 - 2026-12-27
+## 0.1.5 - 2026-12-29
+- Enhancement Points: with your points at the maximum, quests kept counting toward an event's point limit although you received nothing. Quests now give only what you can still hold, and only that counts toward the limit, so you can spend some and come back for the rest (#223).
+- Skipping a quest several times showed the Enhancement Points of one run on the result screen. It now shows all of them. The points you received were always right.
+- Drawing with only a few free gear slots no longer sends you back to the title screen. As long as one slot is free the whole draw goes into your inventory, even past 900. At the limit, the game asks you to make room before the next draw (#224).
+- Panel Missions: "Clear Radiant Artifacts: 1st Tier" has its help page again.
+- Four quest names had the wrong part number: Pursuit of Black Crystals 5, 3-27 and 3-28 (Hard Mode) in Japanese, and 7-24 Open Highlands Pt. 2 in English.
+- Locked event quests say what opens them again: the later quests of six Token Challenge co-op events showed an empty box (#228). One of them also named the wrong quest in English.
+- Japanese version: event quests that open one after another are locked until the one before is cleared, and a tap says which one. The lock was missing before.
+- Abyss Rewards list: after claiming most of a field's missions, the last one showed twice, the second with an empty reward box. Claimed missions now stay on the list as received (#229).
+- Deleting a player on the admin panel left its opened quests on the device, so the next player there started with an open map (#244). On GL the game now asks to be reset the next time it starts: answer Yes and the new player starts clean. The JP game cannot ask, so the panel says to use Delete User Data (ユーザーデータ削除) in the game first.
+- World of Illusions Ultimate: Shiva: the two Blue Dragons in Gates of Shiva Pt. 2 had 500,000 HP each. They now have about 48,000, as on the GL live server (#233).
+- English ability text: about 150 corrections. Rufus's and Amarant's texts name the right abilities and hits (#230, #231, #232, #234), 21 passives show their value instead of "e11d%", and four FR passives no longer name another ability.
+- Chasm events and others like them: boosted characters showed as Restricted after a quest was cleared to PERFECT, once you left the event and came back. They can be used again in every quest there, as the game says (#239, #240). What you already cleared is put right when you open the event.
+- In the same events, clearing a quest to PERFECT with a Restricted character now resets the quest that held it, as the game tells you. Before, both read PERFECT the next time you opened the event.
+- Skip-Quest Tickets: when a skip dropped a ticket, the game counted it twice until the next login. Your real number of tickets was always right (#242).
+- Character voice lines bought in the Dissidia Point Exchange now unlock in the character guide. They were paid for but stayed locked. Lines you already bought unlock when the server starts (#243).
+- Exchange shops: weapons and armor bought with a full inventory go to your Gift Box, but the game did not say so, and it looked like you got nothing. The purchase window now tells you (#248).
+- Gift Box: claiming an artifact while your artifacts are full now leaves it in the box until you have room. Before, it was shown as claimed and came back as a new gift.
+- Story chapters, Lost Chapters and events: a gate that asks for a quest from a quest list now opens as soon as that quest is cleared. Before, it stayed shut until the whole list was done, so Act 4 Ch. 1 Pt. 1 was stuck after 1-20 LUFENIA unless you beat SHINRYU too (#246). Open the map again and a gate you already earned opens.
+
+<details markdown="1">
+<summary>0.1.4 - 2026-12-27</summary>
+
 - Soaring Phoenix: the Intermediate and Expert quests had each other's token drops. Expert now gives more gold and silver tokens than Intermediate (#188).
 - Artifact Tokens in co-op raids: Charging Power: 128% (Expert, EX and COSMOS) and Devourer of Light EX now give the same amounts as similar raids. COSMOS of Charging Power gave no silver tokens at all.
 - Seven more events gave too many Artifact Tokens. A bonus drop came every run instead of half the time (Despair Gathering from Afar, Ruler of Antiquity, Meet Me in Pandaemonium COSMOS, New Year's Incursion, Gigas Mania! and one Power & Magic's Deepest Chasm), or the amount was too high (Tornado, Tornado and Meet Me in Pandaemonium CHAOS).
@@ -32,6 +54,8 @@ the admin panel's Server page. Report issues to:
 - Token Exchange (Forgotten City): each High Shard purchase now gives 10 shards instead of 1.
 - Removing a device's assets and installing them again also threw away the installed patch's files, so the game showed wrong weapons and blank names. The patch's files now stay. If yours are already gone, the server's log says so at start: uninstall the patch on the Patches page and install it again.
 - Report a Problem on iPhone and iPad: the screenshot button did nothing inside the game. A button there now opens the report in your browser, where screenshots work, and what you already typed comes along. On Android what you typed comes along too (#199).
+
+</details>
 
 <details markdown="1">
 <summary>0.1.3 - 2026-12-25</summary>

@@ -1,39 +1,46 @@
 {
     "sig": "qgyH+nKUljWokgpezwfo9/oYmj7Jpnyj37n+jqF3x9E=",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "urls": [],
     "releases": [
+        {
+            "version": "0.1.5",
+            "channel": "beta",
+            "released": "2026-12-29",
+            "desc": "- Enhancement Points: with your points at the maximum, quests kept counting toward an event's point limit although you received nothing. Quests now give only what you can still hold, and only that counts toward the limit, so you can spend some and come back for the rest (#223).\n- Skipping a quest several times showed the Enhancement Points of one run on the result screen. It now shows all of them. The points you received were always right.\n- Drawing with only a few free gear slots no longer sends you back to the title screen. As long as one slot is free the whole draw goes into your inventory, even past 900. At the limit, the game asks you to make room before the next draw (#224).\n- Panel Missions: \"Clear Radiant Artifacts: 1st Tier\" has its help page again.\n- Four quest names had the wrong part number: Pursuit of Black Crystals 5, 3-27 and 3-28 (Hard Mode) in Japanese, and 7-24 Open Highlands Pt. 2 in English.\n- Locked event quests say what opens them again: the later quests of six Token Challenge co-op events showed an empty box (#228). One of them also named the wrong quest in English.\n- Japanese version: event quests that open one after another are locked until the one before is cleared, and a tap says which one. The lock was missing before.\n- Abyss Rewards list: after claiming most of a field's missions, the last one showed twice, the second with an empty reward box. Claimed missions now stay on the list as received (#229).\n- Deleting a player on the admin panel left its opened quests on the device, so the next player there started with an open map (#244). On GL the game now asks to be reset the next time it starts: answer Yes and the new player starts clean. The JP game cannot ask, so the panel says to use Delete User Data (ユーザーデータ削除) in the game first.\n- World of Illusions Ultimate: Shiva: the two Blue Dragons in Gates of Shiva Pt. 2 had 500,000 HP each. They now have about 48,000, as on the GL live server (#233).\n- English ability text: about 150 corrections. Rufus's and Amarant's texts name the right abilities and hits (#230, #231, #232, #234), 21 passives show their value instead of \"e11d%\", and four FR passives no longer name another ability.\n- Chasm events and others like them: boosted characters showed as Restricted after a quest was cleared to PERFECT, once you left the event and came back. They can be used again in every quest there, as the game says (#239, #240). What you already cleared is put right when you open the event.\n- In the same events, clearing a quest to PERFECT with a Restricted character now resets the quest that held it, as the game tells you. Before, both read PERFECT the next time you opened the event.\n- Skip-Quest Tickets: when a skip dropped a ticket, the game counted it twice until the next login. Your real number of tickets was always right (#242).\n- Character voice lines bought in the Dissidia Point Exchange now unlock in the character guide. They were paid for but stayed locked. Lines you already bought unlock when the server starts (#243).\n- Exchange shops: weapons and armor bought with a full inventory go to your Gift Box, but the game did not say so, and it looked like you got nothing. The purchase window now tells you (#248).\n- Gift Box: claiming an artifact while your artifacts are full now leaves it in the box until you have room. Before, it was shown as claimed and came back as a new gift.\n- Story chapters, Lost Chapters and events: a gate that asks for a quest from a quest list now opens as soon as that quest is cleared. Before, it stayed shut until the whole list was done, so Act 4 Ch. 1 Pt. 1 was stuck after 1-20 LUFENIA unless you beat SHINRYU too (#246). Open the map again and a gate you already earned opens.",
+            "builds": {
+                "win-x64": {
+                    "file": "dffoo_server-0.1.5-win-x64.zip",
+                    "size": 113579813,
+                    "sha256": "29881afb3f434cc8955be29c6ae07fd65797a23ed1ec261f202e66c57a68ca79",
+                    "signature": "dcPkc5jcnT3VWL8JOCWSmvhmNy/R2M46vn/ByGbuGNcPNRy/7yQaPOnFkZRkQNZMxd5wMcCxdmagHxDnfoT8Cg=="
+                },
+                "linux-x64": {
+                    "file": "dffoo_server-0.1.5-linux-x64.zip",
+                    "size": 105875063,
+                    "sha256": "43bb04fc7a5c21c8190e0a796e6c3ca0b5b74d759d7201646a131eadc3688475",
+                    "signature": "+YpHwhaUEYFsK4q4HBS9IoS7uaD8Lb2DWgG6ZpKFM2+fL1U+A8hS71PkPLBRPJgIjoqdt/6XDAVbEi6ieu6XDg=="
+                },
+                "linux-arm64": {
+                    "file": "dffoo_server-0.1.5-linux-arm64.zip",
+                    "size": 105493200,
+                    "sha256": "c258baba6bdf564685bac1d433dfa7620e3f7cf1de958c7f574d2234f5a503f5",
+                    "signature": "rFuofxbyqsnlAcJ054U/QHXMwdCiTrM+7xci4CjpIuftz/lX3BxMiQf/6RzdPldtwY1SATYZQ3NlOyBr72QPAw=="
+                },
+                "mac-arm64": {
+                    "file": "dffoo_server-0.1.5-mac-arm64.zip",
+                    "size": 101690231,
+                    "sha256": "1c5d7e14ac5f45d086f9da7444c0398635cb19dc18343b6df9c3b684a066d4c5",
+                    "signature": "nJP+6R+R0eX4oa3k0bdBzfPIb/mMC3xlaUEjG7I81oAHbLyAicdIyY/MmwQ99ur6Fo5Cc6r+pZTKklJwTsLKDw=="
+                }
+            }
+        },
         {
             "version": "0.1.4",
             "channel": "beta",
             "released": "2026-12-27",
             "desc": "- Soaring Phoenix: the Intermediate and Expert quests had each other's token drops. Expert now gives more gold and silver tokens than Intermediate (#188).\n- Artifact Tokens in co-op raids: Charging Power: 128% (Expert, EX and COSMOS) and Devourer of Light EX now give the same amounts as similar raids. COSMOS of Charging Power gave no silver tokens at all.\n- Seven more events gave too many Artifact Tokens. A bonus drop came every run instead of half the time (Despair Gathering from Afar, Ruler of Antiquity, Meet Me in Pandaemonium COSMOS, New Year's Incursion, Gigas Mania! and one Power & Magic's Deepest Chasm), or the amount was too high (Tornado, Tornado and Meet Me in Pandaemonium CHAOS).\n- Queen of Charm: Catalyst: its last quest, Magic's Deepest Chasm, gave only 1 of each token. It now gives a proper amount of gold and silver tokens, and Higher Artifact Orbs.\n- Centaurion's Reign – Tyrant Raid: Tyrant and its blade stood in the wrong places in every quest. They now stand as the Liquid Warrior and its sword do. One of the Mission Quests with Tyrant is fixed too.\n- Enemies stood inside each other in Power & Magic's Chasm Theta: Rising: the two Heretic Sandworms (#198) and the two Heretic Skull Dragons (#200). They now stand apart. The same is fixed in Soaring Flames, Supplication for Catastrophe HARD, Recurring World HARD and Mission Quests 1.\n- Heartless Gaze: Catalyst and Rising: the two Heretic Defender Z stood too close together. They now stand as they do in Heartless Gaze: Pitch (#212, #214).\n- Heartless Gaze: Pitch: the two Heretic Abaddon in Power's Chasm stood inside each other (#216). They now stand apart. The same is fixed for large enemies in Cloudy with a Chance of Squall, Recurring World HARD, execute.neutralize_opposition HARD and Crimson Arms: Pitch.\n- Return of the Queen: an enemy stood on top of your party, in every quest. All three now stand in front of it.\n- The Abandoned Laboratory HARD: its enemies were split into the wrong waves, so a Count Steam fought beside the two Ancient Rulers. The waves now match Normal and Very Hard (#204).\n- On GL, the four \"Rivalry Between Light and Dark\" raids said \"no longer available\" while locked. They now say which Act 3 Finale quest unlocks them (#189).\n- On JP, the Act 4 Final Chapter could go missing from the Talk Theater with some events switched on. Fixed.\n- Armor exchanges: an armor that needs the tier before it could be bought after buying one copy of that tier. It now opens only once that armor is maxed and its passive learned, as the requirement says, and stays open if you sell it afterwards (#192, #211).\n- Galuf's Crystal Helm+ showed its passive and sphere slot as locked after being maxed, if his Diamond Mail was maxed before it. Both now unlock. If your helm is already maxed, it is put right when the server starts (#197).\n- One weapon or armour a player owned could not be enhanced from a character's Weapon Passives or Armor Passives page: the game said they did not have it (#208).\n- When a player's save file was read only, or open in another program such as an antivirus or a backup, the game carried on but that part of the save was lost at the next login. G Tokens could be spent and the Dissidia Points they paid for disappear. The server now saves it anyway. If it really cannot, the game says so and nothing is taken (#213).\n- After \"Delete User Data\", a new player was shown the last player's crystals, crystal sparkles and enhancement points. With those, a character's crystal strength seemed to go up for free, but it was never saved. A new player now starts with the right numbers (#219, #195).\n- Account page: switching to another player on a device that was already played on, without resetting it first, made that player's map look fully open. The page now stops and shows the reset steps before it switches (#205).\n- Account page: after \"Link to Account\", the page still said the player was not on your account. It now shows it on the list.\n- When crystal strength, a Force level or a summon board space cannot be paid for, the game now says why. Before, it showed the upgrade as done, and it was gone after a restart.\n- Hard mode of the Lost Chapters, Intersecting Wills and Act 3 chapters with a LUFENIA list could stay just short of 100% with everything done, so they never read Complete and \"Complete the Lost Chapter in Hard Mode\" could not be met. Fixed. For one you already finished, open its map once (#194, #202).\n- The \"Complete\" mission of 19 other Lost Chapters and Intersecting Wills could never be met. Fixed the same way.\n- Guy's Lost Chapter: the Pt. 14 LUFENIA and LUFENIA+ missions in Hard Mode looked at the wrong battle, so most of them could not be met. The Act 3 Interlude mission \"Complete 12-16 SHINRYU\" was met by LUFENIA instead. Both fixed.\n- The \"Clear\" mission of a chapter or event counted its cutscenes and chests too, so Ch. 3 read 32/33 on Normal and 21/33 on Hard with the same battles done. It now counts battles, as its goal does. One that reads too high is put right the next time you clear a quest there (#210).\n- Token Exchange (Forgotten City): each High Shard purchase now gives 10 shards instead of 1.\n- Removing a device's assets and installing them again also threw away the installed patch's files, so the game showed wrong weapons and blank names. The patch's files now stay. If yours are already gone, the server's log says so at start: uninstall the patch on the Patches page and install it again.\n- Report a Problem on iPhone and iPad: the screenshot button did nothing inside the game. A button there now opens the report in your browser, where screenshots work, and what you already typed comes along. On Android what you typed comes along too (#199).",
-            "builds": {
-                "win-x64": {
-                    "file": "dffoo_server-0.1.4-win-x64.zip",
-                    "size": 113566041,
-                    "sha256": "9c26b3b117774ba01088a8cdca5eed20337cd616b571be3da8b861066575cc2c",
-                    "signature": "ShYnoZBpVMh+IaT6EvLmmi7I3zN8Ukjhsd9fNgK7ZXSIRPNQ1Ps9QWqc39bxcLRYHnvfGhDx080szkDaxKYLDg=="
-                },
-                "linux-x64": {
-                    "file": "dffoo_server-0.1.4-linux-x64.zip",
-                    "size": 105860245,
-                    "sha256": "3e079b6414d50dbc0e4fb2fe76a3e99e0314a52846c5164e20d806f8e6ef6515",
-                    "signature": "0CoBz4HBv+yFeEDsGeK4Ci4idv/biernNYfJ9+2U5wALGCsmQjksT0MtbwLYK2HtpSMMUztJoGO9aMkX1BsCDg=="
-                },
-                "linux-arm64": {
-                    "file": "dffoo_server-0.1.4-linux-arm64.zip",
-                    "size": 105480855,
-                    "sha256": "c04687dd316c011754f677813b2384941db3ed1cb9a53c309d2c9a1ea706b9fc",
-                    "signature": "aGzt1ROJntrE1/gLVQyWgGqipdYepXK0ASCZN7PJkxhA+BZmQ2D2PaCjfYY9R1R+owmffkH8svDOhatSw5NJAQ=="
-                },
-                "mac-arm64": {
-                    "file": "dffoo_server-0.1.4-mac-arm64.zip",
-                    "size": 101676178,
-                    "sha256": "b6b800910946ed5cbc947f545be4c0f4aee56851f7733efe58b3f5f7ff4ae638",
-                    "signature": "Amm+yvaSUXWJPA51hkK33yaRGw/8e1dNoi0WiknY18V+rnXnf1PthqLlUh44+d1yL6iXg+f36m+u5rwfBEsYDA=="
-                }
-            }
+            "builds": {}
         },
         {
             "version": "0.1.3",
