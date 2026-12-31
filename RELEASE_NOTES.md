@@ -4,7 +4,43 @@ What changed in each build of the server, newest first. The version a server run
 the admin panel's Server page. Report issues to:
 [https://github.com/hearhellacopters/dffoo_issues/issues](https://github.com/hearhellacopters/dffoo_issues/issues).
 
-## 0.1.5 - 2026-12-29
+## 0.1.6 - 2026-12-31
+- Queen of Charm event exchange: Dissidia Points gave 1 point per exchange. They now give 100, as in every other event exchange (#251).
+- One-Horned King of Beasts event exchange: 100 Gems could be bought 600 times for 600 tokens each. It is now 6 times for 10 tokens each, as it was in the live game (#262).
+- Rancor from the Woods event exchange: the Power Token and the Power Stone gave 100 for one exchange. They give 1 now, as in the other event exchanges.
+- Belching Purple event exchange: 100 Gems could be bought 500 times and 100 Dissidia Points 600 times. It is 5 and 6 times now (#288).
+- The Sorceress's Guard Dog and Crevasse β [Co-Op] event exchanges: 100 Gems could be bought 500 and 300 times. It is 5 and 3 times now.
+- Clanging All the Way and Steel Predator event exchanges: the stock of Bloom Fragments was the same number as their price (up to 500). It is 8 and 14, and 6 and 6, as in the exchanges like them. Malodorous Night had the same slip on Dissidia Points: 8 now, not 50. So did Carol of the Osseous Chariot on Dissidia Points (3 now) and Guard Tokens (5 now).
+- English ability text: Cait Sith's HP Attack after his burst is called Transform, as his burst says (#258). Several of Angeal's descriptions are corrected (#256, #260, #263, #264, #266, #293), and so are small mistakes on eight other abilities.
+- English ability text: gear passives of Cait Sith (#268), Leon, Xezat, Garland and Eiko named the wrong FR or burst ability. They now use the name the ability itself has. Eiko's FR passive also gave its opening HP damage bonus as 110% where it is 120%. Only the text changed.
+- Evil Gazes at Dusk, Ogres Parade the Night and Soul Caged by Dawn boost every character, but Amarant, Angeal, Rufus and Xezat were left out. They are boosted now (#267).
+- New Year's Incursion: the two enemies of the first wave stood inside each other. They stand apart now (#270).
+- Hell Wyrm, Kaiser Behemoth and Cerberus raids, and Finis est Initium VERY HARD: the big enemy fighting beside a single Manikin stood in the middle of your party. It stands across from the party now.
+- Enemies stood inside each other in 22 more waves, most of them in the Abyss (A New Episode, Mist Memoria, A Lead to the Thick of It, Dateless Rendezvous) and Transcendence. They stand apart now. The Sweepers beside the Disaster Machine are out from under it too, which the earlier fix had not done (#128).
+- Hall of Rivals: Gizamaluke died with the big boss animation that ends a fight, and then the next wave came. That animation now plays on the last wave only, there and in 49 more quests, Umbral Equinox NORMAL among them (#275, #287).
+- English quest names: the RE-SHINRYU quests of The Icey Swordsman, Memories and Act 4 Ch. 7, Ch. 8 and the Final Chapter showed no difficulty. They show it now, and their missions say RE-SHINRYU too (#276).
+- Six missions counted another quest than the one they name, so doing what they said gave nothing: Clear and Complete Conqueror's Duty Pt. 14 CHAOS, Clear Crumbling Sepulcher Pt. 1 CHAOS, Clear and Complete the CHAOS quest of Act 3 Ch. 4 Pt. 1 (4-16 Mechanical Impediment), and Complete Power & Magic's Deepest Chasm: Rising.
+- Japanese mission texts: 241 missions named the wrong quest or event, most of them the token missions of three Token Challenges.
+- English mission texts: 42 missions named the wrong quest or had a typo, such as Gentleman, Gentleman asking for Tornado, Tornado CHAOS (#290), Umbral Equinox and Deciduous Encounter: Engage.
+- Memorial Battle rewards: ten missions said "with in" instead of "within" (#277).
+- 3 Headed Storm and execute.neutralize_opposition: a locked quest opened an empty box. It now says which quest opens it (#279). LUFENIA and above ask you to complete the quest before them, as in the live game.
+- 33 older events, such as Queen of Charm, Garden of Despair and Finis est Initium: a locked quest that opened an empty box now says which quest opens it.
+- Cloudy with a Chance of Feathers: CHAOS opens once COSMOS is completed, as its text says. It also needed the co-op quest before.
+- Single Challenge Act 4 Ch. 8 Pt. 2 and Memorial Battle Stage 5: CHAOS and LUFENIA were open from the start. They open one after another, as in the other Single Challenges.
+- Tidus's Slash Extension passive: the text now says that Slash Combo ends with a second HP attack (#295). The attack itself has not changed.
+- Xezat's Blizzard Vortex Power passive: its last line, the BRV damage boost for Blizzard Vortex, was missing from the text (#296).
+- Xezat's enhancement board: the "Swordsman Xezat Boost Up" space showed boxes in place of its name (#294).
+- Ally Costume exchange: the second costume of Gladiolus showed his name as Gladio (#271).
+- Paladin Cecil's voice: most of his attacks played the wrong line, a sound effect or nothing, and his BRV attack could play his death cry. Each now has its own line, and the attack sounds that were off are right too (#281).
+- Abyss list: scrolling down and back up could leave a Rewards button that did nothing on another entry (#272). Every Abyss now shows a Suggested Total Power, as Normalis and Perfectum did, and its rewards are opened from inside the Abyss.
+- Server on an Apple Silicon Mac: "Restart to update" only started the old version again, because the Mac stopped the new program before it could run. It works from this version on. To get here from 0.1.3, 0.1.4 or 0.1.5, see "On an Apple Silicon Mac" in section 9 of the guide.
+- If the server is closed before a patch or the game files have finished installing (a phone running the server can do that by itself), it finishes the job on its next start. Before, the game stopped at the same file every time with "Game data has been updated".
+- If an update cannot start, the Server page and the server's window now say so.
+- The game downloads its ability tables again after this update. It can stand still for several seconds while it does: wait and don't tap the screen.
+
+<details markdown="1">
+<summary>0.1.5 - 2026-12-29</summary>
+
 - Enhancement Points: with your points at the maximum, quests kept counting toward an event's point limit although you received nothing. Quests now give only what you can still hold, and only that counts toward the limit, so you can spend some and come back for the rest (#223).
 - Skipping a quest several times showed the Enhancement Points of one run on the result screen. It now shows all of them. The points you received were always right.
 - Drawing with only a few free gear slots no longer sends you back to the title screen. As long as one slot is free the whole draw goes into your inventory, even past 900. At the limit, the game asks you to make room before the next draw (#224).
@@ -23,6 +59,8 @@ the admin panel's Server page. Report issues to:
 - Exchange shops: weapons and armor bought with a full inventory go to your Gift Box, but the game did not say so, and it looked like you got nothing. The purchase window now tells you (#248).
 - Gift Box: claiming an artifact while your artifacts are full now leaves it in the box until you have room. Before, it was shown as claimed and came back as a new gift.
 - Story chapters, Lost Chapters and events: a gate that asks for a quest from a quest list now opens as soon as that quest is cleared. Before, it stayed shut until the whole list was done, so Act 4 Ch. 1 Pt. 1 was stuck after 1-20 LUFENIA unless you beat SHINRYU too (#246). Open the map again and a gate you already earned opens.
+
+</details>
 
 <details markdown="1">
 <summary>0.1.4 - 2026-12-27</summary>

@@ -1,39 +1,46 @@
 {
     "sig": "qgyH+nKUljWokgpezwfo9/oYmj7Jpnyj37n+jqF3x9E=",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "urls": [],
     "releases": [
+        {
+            "version": "0.1.6",
+            "channel": "beta",
+            "released": "2026-12-31",
+            "desc": "- Queen of Charm event exchange: Dissidia Points gave 1 point per exchange. They now give 100, as in every other event exchange (#251).\n- One-Horned King of Beasts event exchange: 100 Gems could be bought 600 times for 600 tokens each. It is now 6 times for 10 tokens each, as it was in the live game (#262).\n- Rancor from the Woods event exchange: the Power Token and the Power Stone gave 100 for one exchange. They give 1 now, as in the other event exchanges.\n- Belching Purple event exchange: 100 Gems could be bought 500 times and 100 Dissidia Points 600 times. It is 5 and 6 times now (#288).\n- The Sorceress's Guard Dog and Crevasse β [Co-Op] event exchanges: 100 Gems could be bought 500 and 300 times. It is 5 and 3 times now.\n- Clanging All the Way and Steel Predator event exchanges: the stock of Bloom Fragments was the same number as their price (up to 500). It is 8 and 14, and 6 and 6, as in the exchanges like them. Malodorous Night had the same slip on Dissidia Points: 8 now, not 50. So did Carol of the Osseous Chariot on Dissidia Points (3 now) and Guard Tokens (5 now).\n- English ability text: Cait Sith's HP Attack after his burst is called Transform, as his burst says (#258). Several of Angeal's descriptions are corrected (#256, #260, #263, #264, #266, #293), and so are small mistakes on eight other abilities.\n- English ability text: gear passives of Cait Sith (#268), Leon, Xezat, Garland and Eiko named the wrong FR or burst ability. They now use the name the ability itself has. Eiko's FR passive also gave its opening HP damage bonus as 110% where it is 120%. Only the text changed.\n- Evil Gazes at Dusk, Ogres Parade the Night and Soul Caged by Dawn boost every character, but Amarant, Angeal, Rufus and Xezat were left out. They are boosted now (#267).\n- New Year's Incursion: the two enemies of the first wave stood inside each other. They stand apart now (#270).\n- Hell Wyrm, Kaiser Behemoth and Cerberus raids, and Finis est Initium VERY HARD: the big enemy fighting beside a single Manikin stood in the middle of your party. It stands across from the party now.\n- Enemies stood inside each other in 22 more waves, most of them in the Abyss (A New Episode, Mist Memoria, A Lead to the Thick of It, Dateless Rendezvous) and Transcendence. They stand apart now. The Sweepers beside the Disaster Machine are out from under it too, which the earlier fix had not done (#128).\n- Hall of Rivals: Gizamaluke died with the big boss animation that ends a fight, and then the next wave came. That animation now plays on the last wave only, there and in 49 more quests, Umbral Equinox NORMAL among them (#275, #287).\n- English quest names: the RE-SHINRYU quests of The Icey Swordsman, Memories and Act 4 Ch. 7, Ch. 8 and the Final Chapter showed no difficulty. They show it now, and their missions say RE-SHINRYU too (#276).\n- Six missions counted another quest than the one they name, so doing what they said gave nothing: Clear and Complete Conqueror's Duty Pt. 14 CHAOS, Clear Crumbling Sepulcher Pt. 1 CHAOS, Clear and Complete the CHAOS quest of Act 3 Ch. 4 Pt. 1 (4-16 Mechanical Impediment), and Complete Power & Magic's Deepest Chasm: Rising.\n- Japanese mission texts: 241 missions named the wrong quest or event, most of them the token missions of three Token Challenges.\n- English mission texts: 42 missions named the wrong quest or had a typo, such as Gentleman, Gentleman asking for Tornado, Tornado CHAOS (#290), Umbral Equinox and Deciduous Encounter: Engage.\n- Memorial Battle rewards: ten missions said \"with in\" instead of \"within\" (#277).\n- 3 Headed Storm and execute.neutralize_opposition: a locked quest opened an empty box. It now says which quest opens it (#279). LUFENIA and above ask you to complete the quest before them, as in the live game.\n- 33 older events, such as Queen of Charm, Garden of Despair and Finis est Initium: a locked quest that opened an empty box now says which quest opens it.\n- Cloudy with a Chance of Feathers: CHAOS opens once COSMOS is completed, as its text says. It also needed the co-op quest before.\n- Single Challenge Act 4 Ch. 8 Pt. 2 and Memorial Battle Stage 5: CHAOS and LUFENIA were open from the start. They open one after another, as in the other Single Challenges.\n- Tidus's Slash Extension passive: the text now says that Slash Combo ends with a second HP attack (#295). The attack itself has not changed.\n- Xezat's Blizzard Vortex Power passive: its last line, the BRV damage boost for Blizzard Vortex, was missing from the text (#296).\n- Xezat's enhancement board: the \"Swordsman Xezat Boost Up\" space showed boxes in place of its name (#294).\n- Ally Costume exchange: the second costume of Gladiolus showed his name as Gladio (#271).\n- Paladin Cecil's voice: most of his attacks played the wrong line, a sound effect or nothing, and his BRV attack could play his death cry. Each now has its own line, and the attack sounds that were off are right too (#281).\n- Abyss list: scrolling down and back up could leave a Rewards button that did nothing on another entry (#272). Every Abyss now shows a Suggested Total Power, as Normalis and Perfectum did, and its rewards are opened from inside the Abyss.\n- Server on an Apple Silicon Mac: \"Restart to update\" only started the old version again, because the Mac stopped the new program before it could run. It works from this version on. To get here from 0.1.3, 0.1.4 or 0.1.5, see \"On an Apple Silicon Mac\" in section 9 of the guide.\n- If the server is closed before a patch or the game files have finished installing (a phone running the server can do that by itself), it finishes the job on its next start. Before, the game stopped at the same file every time with \"Game data has been updated\".\n- If an update cannot start, the Server page and the server's window now say so.\n- The game downloads its ability tables again after this update. It can stand still for several seconds while it does: wait and don't tap the screen.",
+            "builds": {
+                "win-x64": {
+                    "file": "dffoo_server-0.1.6-win-x64.zip",
+                    "size": 113594216,
+                    "sha256": "74f37a4b2dc2ceaa46fb02bdef9ed20d8113767cd90761c573973b58387c364f",
+                    "signature": "hDQgQk33T4Xq65BvPKDjuCKfdBsBGPXHgYCrzWVE/qL3mFi8DxO/9EU4E1oqdtFwdDM8uI87HGQ8zXccjGOsBA=="
+                },
+                "linux-x64": {
+                    "file": "dffoo_server-0.1.6-linux-x64.zip",
+                    "size": 105889426,
+                    "sha256": "42d8d940ed0d36dfa571c7d646011ae76d860e5dd6e28fea561252230a39300b",
+                    "signature": "HcrKzFugjQJFSF6q5Gl7dfAWtsPY8wDXsiicEzQ+qdScENkQoS0FH6vP8427SxqPOTcfoGFoRTDDSwdJaeFSDA=="
+                },
+                "linux-arm64": {
+                    "file": "dffoo_server-0.1.6-linux-arm64.zip",
+                    "size": 105509932,
+                    "sha256": "f9d97e6eec1087740eb88a5e2ae0eea73b44bef3aca4332e0fa23fe67c6304a9",
+                    "signature": "dRoVMwNvCtdHtQICCIobDGEHSsQD1KwhT1JeJqLPlDD6yjazmrC1gYIpekQrN0KQfW+fdKbhyYnOpJ1QYnqiBw=="
+                },
+                "mac-arm64": {
+                    "file": "dffoo_server-0.1.6-mac-arm64.zip",
+                    "size": 101705785,
+                    "sha256": "d96ac6a4af46869aa458cc48a817ab04161470fddbc57c8b8922348fa3a16b2e",
+                    "signature": "z68iD7UjxBXiqvDh6xttv46cn5Bxp25DQF69WTOk0i76VoHYA6dh1MLunsDs796qaoZsV6HFSTzteHcmUpcZBg=="
+                }
+            }
+        },
         {
             "version": "0.1.5",
             "channel": "beta",
             "released": "2026-12-29",
             "desc": "- Enhancement Points: with your points at the maximum, quests kept counting toward an event's point limit although you received nothing. Quests now give only what you can still hold, and only that counts toward the limit, so you can spend some and come back for the rest (#223).\n- Skipping a quest several times showed the Enhancement Points of one run on the result screen. It now shows all of them. The points you received were always right.\n- Drawing with only a few free gear slots no longer sends you back to the title screen. As long as one slot is free the whole draw goes into your inventory, even past 900. At the limit, the game asks you to make room before the next draw (#224).\n- Panel Missions: \"Clear Radiant Artifacts: 1st Tier\" has its help page again.\n- Four quest names had the wrong part number: Pursuit of Black Crystals 5, 3-27 and 3-28 (Hard Mode) in Japanese, and 7-24 Open Highlands Pt. 2 in English.\n- Locked event quests say what opens them again: the later quests of six Token Challenge co-op events showed an empty box (#228). One of them also named the wrong quest in English.\n- Japanese version: event quests that open one after another are locked until the one before is cleared, and a tap says which one. The lock was missing before.\n- Abyss Rewards list: after claiming most of a field's missions, the last one showed twice, the second with an empty reward box. Claimed missions now stay on the list as received (#229).\n- Deleting a player on the admin panel left its opened quests on the device, so the next player there started with an open map (#244). On GL the game now asks to be reset the next time it starts: answer Yes and the new player starts clean. The JP game cannot ask, so the panel says to use Delete User Data (ユーザーデータ削除) in the game first.\n- World of Illusions Ultimate: Shiva: the two Blue Dragons in Gates of Shiva Pt. 2 had 500,000 HP each. They now have about 48,000, as on the GL live server (#233).\n- English ability text: about 150 corrections. Rufus's and Amarant's texts name the right abilities and hits (#230, #231, #232, #234), 21 passives show their value instead of \"e11d%\", and four FR passives no longer name another ability.\n- Chasm events and others like them: boosted characters showed as Restricted after a quest was cleared to PERFECT, once you left the event and came back. They can be used again in every quest there, as the game says (#239, #240). What you already cleared is put right when you open the event.\n- In the same events, clearing a quest to PERFECT with a Restricted character now resets the quest that held it, as the game tells you. Before, both read PERFECT the next time you opened the event.\n- Skip-Quest Tickets: when a skip dropped a ticket, the game counted it twice until the next login. Your real number of tickets was always right (#242).\n- Character voice lines bought in the Dissidia Point Exchange now unlock in the character guide. They were paid for but stayed locked. Lines you already bought unlock when the server starts (#243).\n- Exchange shops: weapons and armor bought with a full inventory go to your Gift Box, but the game did not say so, and it looked like you got nothing. The purchase window now tells you (#248).\n- Gift Box: claiming an artifact while your artifacts are full now leaves it in the box until you have room. Before, it was shown as claimed and came back as a new gift.\n- Story chapters, Lost Chapters and events: a gate that asks for a quest from a quest list now opens as soon as that quest is cleared. Before, it stayed shut until the whole list was done, so Act 4 Ch. 1 Pt. 1 was stuck after 1-20 LUFENIA unless you beat SHINRYU too (#246). Open the map again and a gate you already earned opens.",
-            "builds": {
-                "win-x64": {
-                    "file": "dffoo_server-0.1.5-win-x64.zip",
-                    "size": 113579813,
-                    "sha256": "29881afb3f434cc8955be29c6ae07fd65797a23ed1ec261f202e66c57a68ca79",
-                    "signature": "dcPkc5jcnT3VWL8JOCWSmvhmNy/R2M46vn/ByGbuGNcPNRy/7yQaPOnFkZRkQNZMxd5wMcCxdmagHxDnfoT8Cg=="
-                },
-                "linux-x64": {
-                    "file": "dffoo_server-0.1.5-linux-x64.zip",
-                    "size": 105875063,
-                    "sha256": "43bb04fc7a5c21c8190e0a796e6c3ca0b5b74d759d7201646a131eadc3688475",
-                    "signature": "+YpHwhaUEYFsK4q4HBS9IoS7uaD8Lb2DWgG6ZpKFM2+fL1U+A8hS71PkPLBRPJgIjoqdt/6XDAVbEi6ieu6XDg=="
-                },
-                "linux-arm64": {
-                    "file": "dffoo_server-0.1.5-linux-arm64.zip",
-                    "size": 105493200,
-                    "sha256": "c258baba6bdf564685bac1d433dfa7620e3f7cf1de958c7f574d2234f5a503f5",
-                    "signature": "rFuofxbyqsnlAcJ054U/QHXMwdCiTrM+7xci4CjpIuftz/lX3BxMiQf/6RzdPldtwY1SATYZQ3NlOyBr72QPAw=="
-                },
-                "mac-arm64": {
-                    "file": "dffoo_server-0.1.5-mac-arm64.zip",
-                    "size": 101690231,
-                    "sha256": "1c5d7e14ac5f45d086f9da7444c0398635cb19dc18343b6df9c3b684a066d4c5",
-                    "signature": "nJP+6R+R0eX4oa3k0bdBzfPIb/mMC3xlaUEjG7I81oAHbLyAicdIyY/MmwQ99ur6Fo5Cc6r+pZTKklJwTsLKDw=="
-                }
-            }
+            "builds": {}
         },
         {
             "version": "0.1.4",
