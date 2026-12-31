@@ -12,6 +12,7 @@ Table of contense:
 - [Mac Machines](#for-mac-machines)
 - [Linux Machines](#for-linux-machines)
 - [Playing Away From Home (Tailscale)](#playing-away-from-home-tailscale)
+- [Unsupported Guides](#unsupported-guides)
 
 The project status page can be found [here](https://hearhellacopters.github.io/dffoo_gateway/notice/status.html) and credits [here](https://hearhellacopters.github.io/dffoo_gateway/notice/credits.html).
 
@@ -176,8 +177,12 @@ The game normally needs your device and the computer running the offline server 
 
 The same address works at home too, as long as Tailscale is on in both places.
 
-- The server may now show the `100.` address when it starts. To choose which one it shows, set `IP_ADDRESS` in the server's settings. For co-op away from home, set it to the `100.` address.
+- The server may now show the `100.` address when it starts. To choose which one it shows, set `IP_ADDRESS` in the server's settings.
 - Phones and tablets can only run one VPN at a time, so turn any other VPN off. [SideStore](#sidestore) uses one too: switch to it to refresh your apps, then switch back.
 - If the game stops connecting after some months, sign in to Tailscale again. You can turn off key expiry for the server computer on Tailscale's website.
 - To let a friend play on your server, share that one computer with them from Tailscale's website.
 - __Do not__ open the server's port on your router or use Tailscale's Funnel. Both put your server on the public internet.
+
+# Unsupported Guides
+
+Some things are possible but not supported, such as running the server on an Android phone. Those guides are on [their own page](./UNSUPPORTED.md). Please don't expect help or fixes for them.
