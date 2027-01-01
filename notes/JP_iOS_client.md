@@ -9,6 +9,8 @@ What changed in each update of the 1.82.0 client, newest first.
 - Accept in the Gift Box takes what you have room for and leaves the rest, as Accept All does (#280)
 - Fixed a crash on the Enhance Allies screen after coming back from Spheres (#282)
 - The game data downloaded after an update loads faster (#298)
+- Reform after a clear shows the missions and record of the run you just finished, not the ones from before it
+- Fixed a crash after opening about 75 Training Boards in one visit (#303)
 
 <details markdown="1">
 <summary>Update 9 - 2026-12-29</summary>
